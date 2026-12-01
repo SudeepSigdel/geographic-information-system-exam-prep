@@ -49,7 +49,7 @@ Last updated: 2026-12-01 (Asia/Kathmandu)
 - [x] Syntax, data, build, and HTTP checks.
 - [x] Offline exports.
 - [x] GitHub Pages workflow.
-- [ ] Git initialization and deployment readiness audit.
+- [x] Git initialization, clean first commit, and deployment readiness audit.
 
 ## Known issues and assumptions
 
@@ -75,4 +75,4 @@ See `README.md` for the project layout. Key outputs are `docs/`, `data/`, `conte
 
 ## Next recommended action
 
-Initialize the local Git repository, audit tracked files, and connect an authorized GitHub remote. The Pages workflow will deploy after the first push to `main`.
+Connect an authorized GitHub remote and push `main`. The Pages workflow will validate and deploy automatically. No remote was configured in the starting workspace.
