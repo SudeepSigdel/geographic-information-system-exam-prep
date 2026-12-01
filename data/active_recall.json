@@ -1,0 +1,450 @@
+[
+  {
+    "id": "AR-U01-1",
+    "unitId": "U01",
+    "topicId": "U01-T01",
+    "priority": "P3",
+    "prompt": "Explain which statement best defines GIS in your own words.",
+    "answer": "An integrated system for managing, analyzing, and displaying geographically referenced data. GIS links spatial location, attributes, analysis, and visualization."
+  },
+  {
+    "id": "AR-U01-2",
+    "unitId": "U01",
+    "topicId": "U01-T01",
+    "priority": "P3",
+    "prompt": "Explain which set contains the standard five GIS components in your own words.",
+    "answer": "Hardware, software, data, people, and methods. The five components describe resources and organizational practice, not only technologies."
+  },
+  {
+    "id": "AR-U01-3",
+    "unitId": "U01",
+    "topicId": "U01-T03",
+    "priority": "P1",
+    "prompt": "Explain which is a spatial query in your own words.",
+    "answer": "Select schools within 500 m of a highway. “Within” uses a spatial relationship and distance."
+  },
+  {
+    "id": "AR-U01-4",
+    "unitId": "U01",
+    "topicId": "U01-T03",
+    "priority": "P1",
+    "prompt": "What is the main role of GIS after remote sensing and GNSS data are collected in your own words.",
+    "answer": "Integrate them with other layers for query, analysis, and communication. GIS turns observations into integrated, analyzable information but cannot remove every error."
+  },
+  {
+    "id": "AR-U01-5",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "prompt": "A ward polygon and census table both contain ward_id. Which operation is most direct in your own words.",
+    "answer": "Attribute join on ward_id. A common stable key supports an attribute join."
+  },
+  {
+    "id": "AR-U01-6",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "prompt": "When should a spatial join be used in your own words.",
+    "answer": "When records must be related by contains, intersects, or nearest. Spatial joins use geometry relationships rather than a pre-existing key."
+  },
+  {
+    "id": "AR-U01-7",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "prompt": "What is a primary-key property in your own words.",
+    "answer": "It uniquely identifies each row and is not null. A primary key must provide stable row identity."
+  },
+  {
+    "id": "AR-U01-8",
+    "unitId": "U01",
+    "topicId": "U01-T04",
+    "priority": "P3",
+    "prompt": "Explain which sequence makes a GIS case study analytically complete in your own words.",
+    "answer": "Inputs, analysis, output, decision, and limitation. A useful case links evidence and method to a decision and acknowledges limitations."
+  },
+  {
+    "id": "AR-U02-1",
+    "unitId": "U02",
+    "topicId": "U02-T02",
+    "priority": "P2",
+    "prompt": "On a 1:50,000 map, 1 cm represents:",
+    "answer": "500 m. 50,000 cm equals 500 m."
+  },
+  {
+    "id": "AR-U02-2",
+    "unitId": "U02",
+    "topicId": "U02-T02",
+    "priority": "P2",
+    "prompt": "Explain which statement about map scale is correct in your own words.",
+    "answer": "1:5,000 is larger scale and more detailed than 1:500,000. Large-scale maps use a larger representative fraction and show more detail."
+  },
+  {
+    "id": "AR-U02-3",
+    "unitId": "U02",
+    "topicId": "U02-T02",
+    "priority": "P2",
+    "prompt": "A 10 m raster cell describes primarily:",
+    "answer": "Spatial resolution. Cell size indicates spatial sampling detail, not guaranteed accuracy."
+  },
+  {
+    "id": "AR-U02-4",
+    "unitId": "U02",
+    "topicId": "U02-T03",
+    "priority": "P2",
+    "prompt": "Explain which map element explains symbol meaning in your own words.",
+    "answer": "Legend. The legend decodes map symbols."
+  },
+  {
+    "id": "AR-U02-5",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "prompt": "What is the geoid in your own words.",
+    "answer": "An irregular equipotential gravity surface approximating mean sea level. The geoid is a physical gravity-related reference surface."
+  },
+  {
+    "id": "AR-U02-6",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "prompt": "What does a geodetic datum do in your own words.",
+    "answer": "Defines how an ellipsoid is positioned and oriented relative to Earth. A datum establishes the reference framework for coordinates."
+  },
+  {
+    "id": "AR-U02-7",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "prompt": "Explain which projection property preserves local angles and shapes in your own words.",
+    "answer": "Conformal. Conformal projections preserve local angles, though area is distorted."
+  },
+  {
+    "id": "AR-U02-8",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "prompt": "Explain which projection is most suitable for comparing district areas in your own words.",
+    "answer": "An appropriate equal-area projection. Equal-area projection preserves areal relationships."
+  },
+  {
+    "id": "AR-U03-1",
+    "unitId": "U03",
+    "topicId": "U03-T01",
+    "priority": "P2",
+    "prompt": "Explain which phenomenon is most naturally modeled as a field in your own words.",
+    "answer": "Elevation. Elevation has a value conceptually at every location."
+  },
+  {
+    "id": "AR-U03-2",
+    "unitId": "U03",
+    "topicId": "U03-T01",
+    "priority": "P2",
+    "prompt": "Why can a city be a point on one map and a polygon on another in your own words.",
+    "answer": "Representation depends on purpose and scale. Cartographic abstraction changes with intended use and scale."
+  },
+  {
+    "id": "AR-U03-3",
+    "unitId": "U03",
+    "topicId": "U03-T02",
+    "priority": "P1",
+    "prompt": "Explain which data model is generally most natural for satellite imagery in your own words.",
+    "answer": "Raster. Imagery is sampled as a grid of pixel values."
+  },
+  {
+    "id": "AR-U03-4",
+    "unitId": "U03",
+    "topicId": "U03-T02",
+    "priority": "P1",
+    "prompt": "Explain which is a vector strength in your own words.",
+    "answer": "Precise representation of discrete boundaries. Coordinate geometry suits discrete boundaries."
+  },
+  {
+    "id": "AR-U03-5",
+    "unitId": "U03",
+    "topicId": "U03-T02",
+    "priority": "P1",
+    "prompt": "What mainly controls raster spatial detail in your own words.",
+    "answer": "Cell size. Finer cells sample space more densely."
+  },
+  {
+    "id": "AR-U03-6",
+    "unitId": "U03",
+    "topicId": "U03-T03",
+    "priority": "P1",
+    "prompt": "Explain which topology relation allows road-route tracing in your own words.",
+    "answer": "Connectivity. Edges must connect at nodes for network traversal."
+  },
+  {
+    "id": "AR-U03-7",
+    "unitId": "U03",
+    "topicId": "U03-T03",
+    "priority": "P1",
+    "prompt": "Two wards sharing one boundary illustrate:",
+    "answer": "Adjacency. Adjacency means polygons share an edge."
+  },
+  {
+    "id": "AR-U03-8",
+    "unitId": "U03",
+    "topicId": "U03-T03",
+    "priority": "P1",
+    "prompt": "A well point lying inside a district polygon illustrates:",
+    "answer": "Containment. Containment is the inside relationship."
+  },
+  {
+    "id": "AR-U04-1",
+    "unitId": "U04",
+    "topicId": "U04-T01",
+    "priority": "P2",
+    "prompt": "Explain which is primary spatial data capture in your own words.",
+    "answer": "A GNSS field survey. Primary capture observes the world directly."
+  },
+  {
+    "id": "AR-U04-2",
+    "unitId": "U04",
+    "topicId": "U04-T01",
+    "priority": "P2",
+    "prompt": "Explain which factor is least defensible when choosing a capture method in your own words.",
+    "answer": "Choosing only the method with the most attractive output. Method selection should follow fitness for purpose."
+  },
+  {
+    "id": "AR-U04-3",
+    "unitId": "U04",
+    "topicId": "U04-T02",
+    "priority": "P3",
+    "prompt": "What is the best control-point pattern for georeferencing in your own words.",
+    "answer": "Well-distributed, stable, clearly identifiable points. Good spatial distribution constrains the transformation."
+  },
+  {
+    "id": "AR-U04-4",
+    "unitId": "U04",
+    "topicId": "U04-T02",
+    "priority": "P3",
+    "prompt": "Why is a low control-point RMSE insufficient by itself in your own words.",
+    "answer": "Points can be clustered or wrong, and independent checks may still fail. Fit to control points is not independent positional validation."
+  },
+  {
+    "id": "AR-U04-5",
+    "unitId": "U04",
+    "topicId": "U04-T04",
+    "priority": "P2",
+    "prompt": "A tight cluster far from a target center is:",
+    "answer": "Precise but inaccurate. The measurements agree with each other but are biased."
+  },
+  {
+    "id": "AR-U04-6",
+    "unitId": "U04",
+    "topicId": "U04-T04",
+    "priority": "P2",
+    "prompt": "Explain which is a GIS quality dimension in your own words.",
+    "answer": "Logical consistency. Logical consistency assesses adherence to structural rules."
+  },
+  {
+    "id": "AR-U04-7",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "prompt": "GPS is best described as:",
+    "answer": "One satellite navigation system within GNSS. GNSS is the broader category."
+  },
+  {
+    "id": "AR-U04-8",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "prompt": "Why are four GPS satellites normally needed in your own words.",
+    "answer": "To solve three position coordinates plus receiver clock bias. The receiver clock is not perfectly synchronized."
+  },
+  {
+    "id": "AR-U05-1",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "prompt": "Explain which operation keeps input features inside a boundary and usually retains input attributes in your own words.",
+    "answer": "Clip. Clip acts like a cookie cutter."
+  },
+  {
+    "id": "AR-U05-2",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "prompt": "Explain which operation keeps common geometry and combines attributes from all inputs in your own words.",
+    "answer": "Intersect. Intersect treats each input as analytical."
+  },
+  {
+    "id": "AR-U05-3",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "prompt": "Explain which operation preserves all polygon areas from both inputs in your own words.",
+    "answer": "Union. Union splits and retains all input polygon areas."
+  },
+  {
+    "id": "AR-U05-4",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "prompt": "What are sliver polygons commonly caused by in your own words.",
+    "answer": "Slightly mismatched overlay boundaries. Small boundary discrepancies create tiny intersection polygons."
+  },
+  {
+    "id": "AR-U05-5",
+    "unitId": "U05",
+    "topicId": "U05-T02",
+    "priority": "P2",
+    "prompt": "Why should buffer distance use a suitable projected CRS or geodesic method in your own words.",
+    "answer": "Angular degrees are not uniform ground metres. Distance must have meaningful ground units."
+  },
+  {
+    "id": "AR-U05-6",
+    "unitId": "U05",
+    "topicId": "U05-T02",
+    "priority": "P2",
+    "prompt": "In network analysis, impedance can represent:",
+    "answer": "Travel time, distance, or cost. Impedance is the quantity minimized or accumulated."
+  },
+  {
+    "id": "AR-U05-7",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "prompt": "A local raster operation depends on:",
+    "answer": "Corresponding cell values at the same location. Local operations calculate cell by cell."
+  },
+  {
+    "id": "AR-U05-8",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "prompt": "A 3x3 mean filter is which operation in your own words.",
+    "answer": "Focal. It uses a neighborhood around each output cell."
+  },
+  {
+    "id": "AR-U06-1",
+    "unitId": "U06",
+    "topicId": "U06-T01",
+    "priority": "P2",
+    "prompt": "Explain which best defines SDI in your own words.",
+    "answer": "A coordinated framework of data, standards, services, policy, institutions, and people. SDI is socio-technical infrastructure, not only a portal."
+  },
+  {
+    "id": "AR-U06-2",
+    "unitId": "U06",
+    "topicId": "U06-T01",
+    "priority": "P2",
+    "prompt": "Explain which is critical for sustainable SDI in your own words.",
+    "answer": "Clear stewardship and long-term governance. Sustainability requires responsibility and resources."
+  },
+  {
+    "id": "AR-U06-3",
+    "unitId": "U06",
+    "topicId": "U06-T02",
+    "priority": "P3",
+    "prompt": "What is the primary purpose of metadata in your own words.",
+    "answer": "Enable discovery, evaluation, access, and correct use. Metadata makes resources understandable and usable."
+  },
+  {
+    "id": "AR-U06-4",
+    "unitId": "U06",
+    "topicId": "U06-T02",
+    "priority": "P3",
+    "prompt": "Explain which metadata element explains how data was created in your own words.",
+    "answer": "Lineage. Lineage records sources and processing history."
+  },
+  {
+    "id": "AR-U06-5",
+    "unitId": "U06",
+    "topicId": "U06-T02",
+    "priority": "P3",
+    "prompt": "What does an SDI clearinghouse usually store or index in your own words.",
+    "answer": "Metadata that points to distributed resources. Catalogues support resource discovery across providers."
+  },
+  {
+    "id": "AR-U06-6",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "prompt": "What is syntactic interoperability in your own words.",
+    "answer": "Compatibility of encodings, formats, and interfaces. Syntax concerns exchange structure, not meaning or law."
+  },
+  {
+    "id": "AR-U06-7",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "prompt": "Why are common file formats insufficient for full interoperability in your own words.",
+    "answer": "Systems may still disagree on meaning, CRS, policy, and responsibility. Interoperability has semantic, spatial, organizational, and legal dimensions."
+  },
+  {
+    "id": "AR-U06-8",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "prompt": "In client-server SDI, who typically executes database queries in your own words.",
+    "answer": "The service/database tier. Servers mediate access to stored data and logic."
+  },
+  {
+    "id": "AR-U07-1",
+    "unitId": "U07",
+    "topicId": "U07-T01",
+    "priority": "P2",
+    "prompt": "Explain which distinction is correct in your own words.",
+    "answer": "Open source concerns software rights; open data concerns data reuse rights. The concepts have different objects and licenses."
+  },
+  {
+    "id": "AR-U07-2",
+    "unitId": "U07",
+    "topicId": "U07-T02",
+    "priority": "P2",
+    "prompt": "Explain which tool is primarily a spatial database extension in your own words.",
+    "answer": "PostGIS. PostGIS adds spatial types, indexes, and functions to PostgreSQL."
+  },
+  {
+    "id": "AR-U07-3",
+    "unitId": "U07",
+    "topicId": "U07-T02",
+    "priority": "P2",
+    "prompt": "Explain which tool is commonly used for raster/vector translation in your own words.",
+    "answer": "GDAL/OGR. GDAL/OGR supports geospatial format conversion and processing."
+  },
+  {
+    "id": "AR-U07-4",
+    "unitId": "U07",
+    "topicId": "U07-T02",
+    "priority": "P2",
+    "prompt": "Explain which tool is commonly used to publish geospatial web services in your own words.",
+    "answer": "GeoServer. GeoServer exposes maps and features through web interfaces."
+  },
+  {
+    "id": "AR-U07-5",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "prompt": "Explain which is the standard three-tier Web GIS sequence in your own words.",
+    "answer": "Client, service/application, data. The tiers separate presentation, logic, and storage."
+  },
+  {
+    "id": "AR-U07-6",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "prompt": "Why serve map tiles in your own words.",
+    "answer": "To cache pre-rendered or prepared map pieces for fast display. Tiles improve delivery speed but need cache management."
+  },
+  {
+    "id": "AR-U07-7",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "prompt": "Explain which is a Web GIS limitation in your own words.",
+    "answer": "Network latency and security exposure. Networked delivery adds performance and security concerns."
+  },
+  {
+    "id": "AR-U07-8",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "prompt": "When may vector features be preferable to map images in your own words.",
+    "answer": "When rich feature interaction and client styling are required. Features enable interaction but may be heavier or sensitive."
+  }
+]

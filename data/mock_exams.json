@@ -1,0 +1,269 @@
+[
+  {
+    "durationMinutes": 180,
+    "fullMarks": 60,
+    "passMarks": 24,
+    "instructions": [
+      "Group A: attempt any two questions. Each question carries 10 marks.",
+      "Group B: attempt any eight questions. Each question carries 5 marks.",
+      "For Question 12, write short notes on any two alternatives."
+    ],
+    "id": "MOCK-HIGH-YIELD",
+    "title": "High-Yield Recurrence Mock",
+    "description": "Emphasizes the most repeated families.",
+    "groupA": [
+      {
+        "n": 1,
+        "marks": 10,
+        "text": "Explain GPS working with a labeled diagram. Discuss error sources and differential correction.",
+        "answerFamily": "F-GPS"
+      },
+      {
+        "n": 2,
+        "marks": 10,
+        "text": "Explain vector overlay. Distinguish clip, intersect and union and describe point, line and polygon overlay cases.",
+        "answerFamily": "F-VECTOR-OVERLAY"
+      },
+      {
+        "n": 3,
+        "marks": 10,
+        "text": "Describe remote sensing stages and the electromagnetic spectrum. Compare active and passive sensing.",
+        "answerFamily": "F-REMOTE-SENSING"
+      }
+    ],
+    "groupB": [
+      {
+        "n": 4,
+        "marks": 5,
+        "text": "Compare raster and vector data models.",
+        "answerFamily": "F-DATA-MODELS"
+      },
+      {
+        "n": 5,
+        "marks": 5,
+        "text": "Explain geoid, ellipsoid and datum.",
+        "answerFamily": "F-GEOID-DATUM"
+      },
+      {
+        "n": 6,
+        "marks": 5,
+        "text": "Explain local, focal and zonal raster operations.",
+        "answerFamily": "F-RASTER-OPERATIONS"
+      },
+      {
+        "n": 7,
+        "marks": 5,
+        "text": "Describe UTM projection.",
+        "answerFamily": "F-PROJECTIONS"
+      },
+      {
+        "n": 8,
+        "marks": 5,
+        "text": "Compare spaghetti and topological models.",
+        "answerFamily": "F-TOPOLOGY"
+      },
+      {
+        "n": 9,
+        "marks": 5,
+        "text": "Define Web GIS and draw its architecture.",
+        "answerFamily": "F-OPEN-WEB-GIS"
+      },
+      {
+        "n": 10,
+        "marks": 5,
+        "text": "Explain interpolation techniques and validation.",
+        "answerFamily": "F-INTERPOLATION"
+      },
+      {
+        "n": 11,
+        "marks": 5,
+        "text": "Explain GIS functions and GPS/remote-sensing roles.",
+        "answerFamily": "F-GIS-FUNCTIONS"
+      },
+      {
+        "n": 12,
+        "marks": 5,
+        "text": "Short notes: (a) map elements (b) SDI (c) map scale and resolution.",
+        "answerFamily": "F-MAP-DESIGN"
+      }
+    ]
+  },
+  {
+    "durationMinutes": 180,
+    "fullMarks": 60,
+    "passMarks": 24,
+    "instructions": [
+      "Group A: attempt any two questions. Each question carries 10 marks.",
+      "Group B: attempt any eight questions. Each question carries 5 marks.",
+      "For Question 12, write short notes on any two alternatives."
+    ],
+    "id": "MOCK-BALANCED",
+    "title": "Balanced Syllabus Mock",
+    "description": "Balances all seven units.",
+    "groupA": [
+      {
+        "n": 1,
+        "marks": 10,
+        "text": "Define geographic phenomena and spatial modeling. Compare raster and vector models with examples.",
+        "answerFamily": "F-DATA-MODELS"
+      },
+      {
+        "n": 2,
+        "marks": 10,
+        "text": "Explain raster overlay and neighborhood operations with worked cell examples.",
+        "answerFamily": "F-RASTER-OVERLAY"
+      },
+      {
+        "n": 3,
+        "marks": 10,
+        "text": "Explain Open GIS and a three-tier Web GIS architecture, including benefits and limitations.",
+        "answerFamily": "F-OPEN-WEB-GIS"
+      }
+    ],
+    "groupB": [
+      {
+        "n": 4,
+        "marks": 5,
+        "text": "Explain spatial and attribute data and their joins.",
+        "answerFamily": "F-SPATIAL-ATTRIBUTE"
+      },
+      {
+        "n": 5,
+        "marks": 5,
+        "text": "Compare accuracy and precision with diagrams.",
+        "answerFamily": "F-QUALITY"
+      },
+      {
+        "n": 6,
+        "marks": 5,
+        "text": "Classify spatial data-capture techniques.",
+        "answerFamily": "F-DATA-CAPTURE"
+      },
+      {
+        "n": 7,
+        "marks": 5,
+        "text": "Describe geodatabase design steps.",
+        "answerFamily": "F-GEODATABASE"
+      },
+      {
+        "n": 8,
+        "marks": 5,
+        "text": "Explain GPS components and working.",
+        "answerFamily": "F-GPS"
+      },
+      {
+        "n": 9,
+        "marks": 5,
+        "text": "Define SDI and metadata and list success factors.",
+        "answerFamily": "F-SDI"
+      },
+      {
+        "n": 10,
+        "marks": 5,
+        "text": "Explain vector buffering and network-analysis concepts.",
+        "answerFamily": "UNIT-U05"
+      },
+      {
+        "n": 11,
+        "marks": 5,
+        "text": "Explain map projection classes and key parameters.",
+        "answerFamily": "F-PROJECTIONS"
+      },
+      {
+        "n": 12,
+        "marks": 5,
+        "text": "Short notes: (a) active/passive sensors (b) map layers (c) GIS applications.",
+        "answerFamily": "F-REMOTE-SENSING"
+      }
+    ]
+  },
+  {
+    "durationMinutes": 180,
+    "fullMarks": 60,
+    "passMarks": 24,
+    "instructions": [
+      "Group A: attempt any two questions. Each question carries 10 marks.",
+      "Group B: attempt any eight questions. Each question carries 5 marks.",
+      "For Question 12, write short notes on any two alternatives."
+    ],
+    "id": "MOCK-CHALLENGING",
+    "title": "Challenging Application Mock",
+    "description": "Emphasizes integration and less-tested syllabus areas.",
+    "groupA": [
+      {
+        "n": 1,
+        "marks": 10,
+        "text": "Design a GIS workflow for municipal flood planning using GNSS, remote sensing, overlay and network analysis. State quality checks.",
+        "answerFamily": "INTEGRATED-U04-U05"
+      },
+      {
+        "n": 2,
+        "marks": 10,
+        "text": "Explain coordinate reference choices, georeferencing and data integration for a national multi-source GIS project.",
+        "answerFamily": "F-PROJECTIONS"
+      },
+      {
+        "n": 3,
+        "marks": 10,
+        "text": "Design an open SDI architecture and discuss metadata, interoperability, licensing, privacy and sustainability.",
+        "answerFamily": "F-SDI"
+      }
+    ],
+    "groupB": [
+      {
+        "n": 4,
+        "marks": 5,
+        "text": "Compare nearest neighbor, bilinear and cubic resampling and select suitable data types.",
+        "answerFamily": "UNIT-U05"
+      },
+      {
+        "n": 5,
+        "marks": 5,
+        "text": "Explain ModelBuilder and Python script-tool validation.",
+        "answerFamily": "UNIT-U05"
+      },
+      {
+        "n": 6,
+        "marks": 5,
+        "text": "Explain SDI legal and ethical issues.",
+        "answerFamily": "UNIT-U06"
+      },
+      {
+        "n": 7,
+        "marks": 5,
+        "text": "Describe open-data quality and license evaluation.",
+        "answerFamily": "UNIT-U07"
+      },
+      {
+        "n": 8,
+        "marks": 5,
+        "text": "Explain topology rules for parcels and roads.",
+        "answerFamily": "F-TOPOLOGY"
+      },
+      {
+        "n": 9,
+        "marks": 5,
+        "text": "Explain IDW with a small calculation and compare kriging.",
+        "answerFamily": "F-INTERPOLATION"
+      },
+      {
+        "n": 10,
+        "marks": 5,
+        "text": "Explain raster NoData, alignment, and weighted-overlay sensitivity.",
+        "answerFamily": "F-RASTER-OVERLAY"
+      },
+      {
+        "n": 11,
+        "marks": 5,
+        "text": "Explain thematic-map selection and misleading design choices.",
+        "answerFamily": "F-MAP-DESIGN"
+      },
+      {
+        "n": 12,
+        "marks": 5,
+        "text": "Short notes: (a) spatial indexes (b) cache invalidation (c) data lineage.",
+        "answerFamily": "F-GEODATABASE"
+      }
+    ]
+  }
+]

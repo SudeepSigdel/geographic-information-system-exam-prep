@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Complete TU B.Sc. CSIT Geographical Information System CSC482 exam preparation platform.">
+  <meta name="color-scheme" content="light dark">
+  <title>GIS Exam Desk | CSC482</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <button class="icon-button mobile-only" id="menu-button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <a class="brand" href="#home"><span class="brand-mark">GIS</span><span>Exam Desk <small>CSC482</small></span></a>
+    <div class="top-actions">
+      <button class="search-trigger" id="search-trigger" aria-label="Open search">Search <kbd>/</kbd></button>
+      <button class="icon-button" id="theme-button" aria-label="Change color theme">Theme</button>
+    </div>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <nav id="nav"></nav>
+      <div class="storage-note">Progress stays in this browser. Export it from the Progress page to move devices.</div>
+    </aside>
+    <main id="main" tabindex="-1"><div class="loading-state">Loading study workspace...</div></main>
+    <aside class="page-toc" id="page-toc" aria-label="On this page"></aside>
+  </div>
+  <dialog id="search-dialog" class="search-dialog">
+    <form method="dialog" class="search-head"><label for="global-search">Search all notes and questions</label><button aria-label="Close search">Close</button></form>
+    <input id="global-search" type="search" placeholder="Try GPS errors, topology, UTM..." autocomplete="off">
+    <div id="search-results" class="search-results" aria-live="polite"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

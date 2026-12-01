@@ -1,0 +1,18 @@
+node_modules/
+.astro/
+.cache/
+coverage/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Preserve source scans locally, but do not publish or commit them without redistribution permission.
+PYQs/*.png
+
+# Local editor and extraction artifacts
+.vscode/
+.idea/
+tmp/
+temp/
+ocr-output/

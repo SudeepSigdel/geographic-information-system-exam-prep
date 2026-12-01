@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "PYQ-2079-01",
+    "year": 2079,
+    "questionNumber": "1",
+    "subQuestion": null,
+    "section": "Long answer",
+    "marks": 10,
+    "marksBreakdown": null,
+    "text": "Differentiate between spaghetti and topological vector data models. Explain what connectivity, adjacency and containment mean in vector topology. Provide an example for each.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U03"
+    ],
+    "topicIds": [
+      "U03-T02",
+      "U03-T03"
+    ],
+    "questionType": "comparison",
+    "familyId": "F-TOPOLOGY",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-02",
+    "year": 2079,
+    "questionNumber": "2",
+    "subQuestion": null,
+    "section": "Long answer",
+    "marks": 10,
+    "marksBreakdown": null,
+    "text": "Describe the different types of raster overlay operations with suitable examples.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U05"
+    ],
+    "topicIds": [
+      "U05-T03"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-RASTER-OVERLAY",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-03",
+    "year": 2079,
+    "questionNumber": "3",
+    "subQuestion": null,
+    "section": "Long answer",
+    "marks": 10,
+    "marksBreakdown": null,
+    "text": "What is Open GIS? Give some examples of open-source GIS and explain web-enabled GIS-based mapping.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U07"
+    ],
+    "topicIds": [
+      "U07-T01",
+      "U07-T02",
+      "U07-T03"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-OPEN-WEB-GIS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-04",
+    "year": 2079,
+    "questionNumber": "4",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Explain the functions of GIS. How are GPS and remote sensing useful in GIS? Explain.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U01",
+      "U04"
+    ],
+    "topicIds": [
+      "U01-T03",
+      "U04-T05",
+      "U04-T06",
+      "U04-T07"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-GIS-FUNCTIONS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-05",
+    "year": 2079,
+    "questionNumber": "5",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Explain the different types of projection systems used in GIS mapping.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U02"
+    ],
+    "topicIds": [
+      "U02-T04"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-PROJECTIONS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-06",
+    "year": 2079,
+    "questionNumber": "6",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Describe datum, geoid and ellipsoid with illustrations.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U02"
+    ],
+    "topicIds": [
+      "U02-T04"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-GEOID-DATUM",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-07",
+    "year": 2079,
+    "questionNumber": "7",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "What are the different components of GPS? Why is differential GPS useful? Explain.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U04"
+    ],
+    "topicIds": [
+      "U04-T05"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-GPS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-08",
+    "year": 2079,
+    "questionNumber": "8",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Differentiate between intersect and clip functions with illustrations.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U05"
+    ],
+    "topicIds": [
+      "U05-T01"
+    ],
+    "questionType": "comparison",
+    "familyId": "F-VECTOR-OVERLAY",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-09",
+    "year": 2079,
+    "questionNumber": "9",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Define map algebra. Describe the common types of neighborhoods used in neighborhood operations.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U05"
+    ],
+    "topicIds": [
+      "U05-T03"
+    ],
+    "questionType": "definition-explanation",
+    "familyId": "F-RASTER-OPERATIONS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-10",
+    "year": 2079,
+    "questionNumber": "10",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "What are the different types of spatial data capture techniques? Explain.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U04"
+    ],
+    "topicIds": [
+      "U04-T01"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-DATA-CAPTURE",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-11",
+    "year": 2079,
+    "questionNumber": "11",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Differentiate between active and passive sensing with illustrations.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U04"
+    ],
+    "topicIds": [
+      "U04-T06"
+    ],
+    "questionType": "comparison",
+    "familyId": "F-REMOTE-SENSING",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-12",
+    "year": 2079,
+    "questionNumber": "12",
+    "subQuestion": "a",
+    "section": "Short answer",
+    "marks": 2.5,
+    "marksBreakdown": null,
+    "text": "Write a short note on projection parameters.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U02"
+    ],
+    "topicIds": [
+      "U02-T04"
+    ],
+    "questionType": "short-note",
+    "familyId": "F-PROJECTIONS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-13",
+    "year": 2079,
+    "questionNumber": "12",
+    "subQuestion": "b",
+    "section": "Short answer",
+    "marks": 2.5,
+    "marksBreakdown": null,
+    "text": "Write a short note on spatial data infrastructure.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U06"
+    ],
+    "topicIds": [
+      "U06-T01"
+    ],
+    "questionType": "short-note",
+    "familyId": "F-SDI",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2079-14",
+    "year": 2079,
+    "questionNumber": "12",
+    "subQuestion": "c",
+    "section": "Short answer",
+    "marks": 2.5,
+    "marksBreakdown": null,
+    "text": "Write a short note on map elements.",
+    "sourceFile": "PYQs/74.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U02"
+    ],
+    "topicIds": [
+      "U02-T03"
+    ],
+    "questionType": "short-note",
+    "familyId": "F-MAP-DESIGN",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-01",
+    "year": 2080,
+    "questionNumber": "1",
+    "subQuestion": null,
+    "section": "Long answer",
+    "marks": 10,
+    "marksBreakdown": "5+5",
+    "text": "Define geographical phenomena and spatial modeling. Differentiate between raster and vector data models.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U03"
+    ],
+    "topicIds": [
+      "U03-T01",
+      "U03-T02"
+    ],
+    "questionType": "definition-comparison",
+    "familyId": "F-DATA-MODELS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-02",
+    "year": 2080,
+    "questionNumber": "2",
+    "subQuestion": null,
+    "section": "Long answer",
+    "marks": 10,
+    "marksBreakdown": null,
+    "text": "Describe the different geoprocessing functions that can be applied on vector data with illustrations.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U05"
+    ],
+    "topicIds": [
+      "U05-T01",
+      "U05-T02"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-VECTOR-OVERLAY",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-03",
+    "year": 2080,
+    "questionNumber": "3",
+    "subQuestion": null,
+    "section": "Long answer",
+    "marks": 10,
+    "marksBreakdown": "5+5",
+    "text": "What do the terms geoid, ellipsoid and datum mean, and how are they related? Describe different types of projection systems.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U02"
+    ],
+    "topicIds": [
+      "U02-T04"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-GEOID-DATUM",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-04",
+    "year": 2080,
+    "questionNumber": "4",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": "2+3",
+    "text": "Explain the benefits of GIS. How can raster data be converted into vector data? Explain.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U01",
+      "U03"
+    ],
+    "topicIds": [
+      "U01-T03",
+      "U03-T04"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-GIS-BENEFITS-CONVERSION",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-05",
+    "year": 2080,
+    "questionNumber": "5",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Explain the three main ways of acquiring data into a GIS.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U04"
+    ],
+    "topicIds": [
+      "U04-T01"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-DATA-CAPTURE",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-06",
+    "year": 2080,
+    "questionNumber": "6",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Describe polygon-in-polygon overlay operations in the vector data model with suitable examples.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U05"
+    ],
+    "topicIds": [
+      "U05-T01"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-VECTOR-OVERLAY",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-07",
+    "year": 2080,
+    "questionNumber": "7",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": "1+4",
+    "text": "Define GPS. Explain how GPS works with illustrations.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U04"
+    ],
+    "topicIds": [
+      "U04-T05"
+    ],
+    "questionType": "definition-explanation",
+    "familyId": "F-GPS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-08",
+    "year": 2080,
+    "questionNumber": "8",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Describe the common types of neighborhoods used in neighborhood operations.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U05"
+    ],
+    "topicIds": [
+      "U05-T03"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-RASTER-OPERATIONS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-09",
+    "year": 2080,
+    "questionNumber": "9",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": "1+4",
+    "text": "What do you mean by metadata? Explain the critical factors of spatial data infrastructure.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U06"
+    ],
+    "topicIds": [
+      "U06-T01",
+      "U06-T02"
+    ],
+    "questionType": "definition-explanation",
+    "familyId": "F-SDI",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-10",
+    "year": 2080,
+    "questionNumber": "10",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": "2+3",
+    "text": "Describe the electromagnetic spectrum with illustrations. What are the various steps in remote sensing?",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U04"
+    ],
+    "topicIds": [
+      "U04-T06"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-REMOTE-SENSING",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-11",
+    "year": 2080,
+    "questionNumber": "11",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Mention the various steps for designing a geodatabase.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U03"
+    ],
+    "topicIds": [
+      "U03-T05"
+    ],
+    "questionType": "procedure",
+    "familyId": "F-GEODATABASE",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-12",
+    "year": 2080,
+    "questionNumber": "12",
+    "subQuestion": "a",
+    "section": "Short answer",
+    "marks": 2.5,
+    "marksBreakdown": null,
+    "text": "Write a short note on active and passive sensors.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U04"
+    ],
+    "topicIds": [
+      "U04-T06"
+    ],
+    "questionType": "short-note",
+    "familyId": "F-REMOTE-SENSING",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-13",
+    "year": 2080,
+    "questionNumber": "12",
+    "subQuestion": "b",
+    "section": "Short answer",
+    "marks": 2.5,
+    "marksBreakdown": null,
+    "text": "Write a short note on a web-based GIS.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U07"
+    ],
+    "topicIds": [
+      "U07-T03"
+    ],
+    "questionType": "short-note",
+    "familyId": "F-OPEN-WEB-GIS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2080-14",
+    "year": 2080,
+    "questionNumber": "12",
+    "subQuestion": "c",
+    "section": "Short answer",
+    "marks": 2.5,
+    "marksBreakdown": null,
+    "text": "Write a short note on map layers.",
+    "sourceFile": "PYQs/75.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U02"
+    ],
+    "topicIds": [
+      "U02-T02"
+    ],
+    "questionType": "short-note",
+    "familyId": "F-MAP-DESIGN",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-01",
+    "year": 2081,
+    "questionNumber": "1",
+    "subQuestion": null,
+    "section": "Long answer",
+    "marks": 10,
+    "marksBreakdown": "3+7",
+    "text": "Explain the functions of a GIS. Differentiate between raster and vector data models with illustrations.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U01",
+      "U03"
+    ],
+    "topicIds": [
+      "U01-T03",
+      "U03-T02"
+    ],
+    "questionType": "explanation-comparison",
+    "familyId": "F-DATA-MODELS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-02",
+    "year": 2081,
+    "questionNumber": "2",
+    "subQuestion": null,
+    "section": "Long answer",
+    "marks": 10,
+    "marksBreakdown": "2+2+6",
+    "text": "What is an overlay operation? List applications of overlay operation. Explain point-in-polygon, line-in-polygon and polygon-in-polygon operations.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U05"
+    ],
+    "topicIds": [
+      "U05-T01"
+    ],
+    "questionType": "definition-explanation",
+    "familyId": "F-VECTOR-OVERLAY",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-03",
+    "year": 2081,
+    "questionNumber": "3",
+    "subQuestion": null,
+    "section": "Long answer",
+    "marks": 10,
+    "marksBreakdown": "2+6+2",
+    "text": "How is GPS different from remote sensing? Explain how GPS works with illustrations. Mention the different errors in GPS.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U04"
+    ],
+    "topicIds": [
+      "U04-T05",
+      "U04-T06"
+    ],
+    "questionType": "comparison-explanation",
+    "familyId": "F-GPS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-04",
+    "year": 2081,
+    "questionNumber": "4",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": "3+2",
+    "text": "What are the differences between spatial and attribute data? How can spatial data join with attribute data? Explain.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U01"
+    ],
+    "topicIds": [
+      "U01-T05"
+    ],
+    "questionType": "comparison-explanation",
+    "familyId": "F-SPATIAL-ATTRIBUTE",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-05",
+    "year": 2081,
+    "questionNumber": "5",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Differentiate between the accuracy and precision of data. Use diagrams to illustrate your answer.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U04"
+    ],
+    "topicIds": [
+      "U04-T04"
+    ],
+    "questionType": "comparison",
+    "familyId": "F-QUALITY",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-06",
+    "year": 2081,
+    "questionNumber": "6",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Differentiate between local and focal operations in raster data with suitable examples.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U05"
+    ],
+    "topicIds": [
+      "U05-T03"
+    ],
+    "questionType": "comparison",
+    "familyId": "F-RASTER-OPERATIONS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-07",
+    "year": 2081,
+    "questionNumber": "7",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": "3+2",
+    "text": "Mention different types of map projection methods. Explain UTM projection system.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U02"
+    ],
+    "topicIds": [
+      "U02-T04"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-PROJECTIONS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-08",
+    "year": 2081,
+    "questionNumber": "8",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Differentiate between spaghetti and topological vector data models with illustrations.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U03"
+    ],
+    "topicIds": [
+      "U03-T03"
+    ],
+    "questionType": "comparison",
+    "familyId": "F-TOPOLOGY",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-09",
+    "year": 2081,
+    "questionNumber": "9",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Explain different types of interpolation techniques in GIS.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U05"
+    ],
+    "topicIds": [
+      "U05-T05"
+    ],
+    "questionType": "explanation",
+    "familyId": "F-INTERPOLATION",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-10",
+    "year": 2081,
+    "questionNumber": "10",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": null,
+    "text": "Differentiate between active and passive sensors with examples.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U04"
+    ],
+    "topicIds": [
+      "U04-T06"
+    ],
+    "questionType": "comparison",
+    "familyId": "F-REMOTE-SENSING",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-11",
+    "year": 2081,
+    "questionNumber": "11",
+    "subQuestion": null,
+    "section": "Short answer",
+    "marks": 5,
+    "marksBreakdown": "3+2",
+    "text": "Define web-based GIS. Explain the benefits of web-based GIS.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U07"
+    ],
+    "topicIds": [
+      "U07-T03"
+    ],
+    "questionType": "definition-explanation",
+    "familyId": "F-OPEN-WEB-GIS",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-12",
+    "year": 2081,
+    "questionNumber": "12",
+    "subQuestion": "a",
+    "section": "Short answer",
+    "marks": 2.5,
+    "marksBreakdown": null,
+    "text": "Write a short note on map elements.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U02"
+    ],
+    "topicIds": [
+      "U02-T03"
+    ],
+    "questionType": "short-note",
+    "familyId": "F-MAP-DESIGN",
+    "extractionConfidence": "high"
+  },
+  {
+    "id": "PYQ-2081-13",
+    "year": 2081,
+    "questionNumber": "12",
+    "subQuestion": "b",
+    "section": "Short answer",
+    "marks": 2.5,
+    "marksBreakdown": null,
+    "text": "Write a short note on map scale and resolution.",
+    "sourceFile": "PYQs/76.png",
+    "page": 1,
+    "courseCodeSource": "CSC468",
+    "courseCodeTarget": "CSC482",
+    "authenticPYQ": true,
+    "modelQuestion": false,
+    "unitIds": [
+      "U02"
+    ],
+    "topicIds": [
+      "U02-T02"
+    ],
+    "questionType": "short-note",
+    "familyId": "F-MAP-DESIGN",
+    "extractionConfidence": "high"
+  }
+]

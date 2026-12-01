@@ -1,0 +1,266 @@
+{
+  "subject": "Geographical Information System",
+  "courseCode": "CSC482",
+  "semester": 8,
+  "programme": "B.Sc. CSIT",
+  "university": "Tribhuvan University",
+  "credits": 3,
+  "nature": "Theory + Lab",
+  "marks": {
+    "theory": 60,
+    "internal": 20,
+    "lab": 20,
+    "total": 100
+  },
+  "passMarks": {
+    "theory": 24,
+    "internal": 8,
+    "lab": 8,
+    "total": 40
+  },
+  "totalTeachingHours": 45,
+  "objective": "Provide theoretical and practical knowledge of Geographic Information System.",
+  "units": [
+    {
+      "id": "U01",
+      "number": 1,
+      "name": "Introduction to Geographic Information System",
+      "hours": 5,
+      "topics": [
+        {
+          "id": "U01-T01",
+          "number": "1.1",
+          "name": "GIS overview, concepts and components"
+        },
+        {
+          "id": "U01-T02",
+          "number": "1.2",
+          "name": "Origin and history of GIS and geospatial technology"
+        },
+        {
+          "id": "U01-T03",
+          "number": "1.3",
+          "name": "Functions and benefits of GIS"
+        },
+        {
+          "id": "U01-T04",
+          "number": "1.4",
+          "name": "Scope and application areas of GIS"
+        },
+        {
+          "id": "U01-T05",
+          "number": "1.5",
+          "name": "DBMS, spatial data and attribute data"
+        }
+      ]
+    },
+    {
+      "id": "U02",
+      "number": 2,
+      "name": "Digital Mapping Concepts and Visualization",
+      "hours": 5,
+      "topics": [
+        {
+          "id": "U02-T01",
+          "number": "2.1",
+          "name": "Geographic features, attributes and database mapping"
+        },
+        {
+          "id": "U02-T02",
+          "number": "2.2",
+          "name": "Thematic maps, map layers, scale, resolution and representation"
+        },
+        {
+          "id": "U02-T03",
+          "number": "2.3",
+          "name": "Map outputs, elements, design and layout"
+        },
+        {
+          "id": "U02-T04",
+          "number": "2.4",
+          "name": "Coordinate systems, projection systems and coordinate conversion"
+        }
+      ]
+    },
+    {
+      "id": "U03",
+      "number": 3,
+      "name": "Spatial Data Structure and Database Design",
+      "hours": 6,
+      "topics": [
+        {
+          "id": "U03-T01",
+          "number": "3.1",
+          "name": "Geographic phenomena, objects, fields and spatial modeling"
+        },
+        {
+          "id": "U03-T02",
+          "number": "3.2",
+          "name": "Vector and raster data models"
+        },
+        {
+          "id": "U03-T03",
+          "number": "3.3",
+          "name": "Spatial relationships and topology"
+        },
+        {
+          "id": "U03-T04",
+          "number": "3.4",
+          "name": "GIS data formats and data conversion"
+        },
+        {
+          "id": "U03-T05",
+          "number": "3.5",
+          "name": "Spatial database and geodatabase design"
+        }
+      ]
+    },
+    {
+      "id": "U04",
+      "number": 4,
+      "name": "Data Acquisition, Data Quality and Management",
+      "hours": 9,
+      "topics": [
+        {
+          "id": "U04-T01",
+          "number": "4.1",
+          "name": "Spatial data capture methods"
+        },
+        {
+          "id": "U04-T02",
+          "number": "4.2",
+          "name": "Georeferencing and digitization"
+        },
+        {
+          "id": "U04-T03",
+          "number": "4.3",
+          "name": "Data preparation, conversion and integration"
+        },
+        {
+          "id": "U04-T04",
+          "number": "4.4",
+          "name": "Spatial data quality, accuracy and precision"
+        },
+        {
+          "id": "U04-T05",
+          "number": "4.5",
+          "name": "GNSS and GPS principles"
+        },
+        {
+          "id": "U04-T06",
+          "number": "4.6",
+          "name": "Remote sensing principles and electromagnetic spectrum"
+        },
+        {
+          "id": "U04-T07",
+          "number": "4.7",
+          "name": "Integration of remote sensing and GNSS with GIS"
+        }
+      ]
+    },
+    {
+      "id": "U05",
+      "number": 5,
+      "name": "Spatial Analysis",
+      "hours": 10,
+      "topics": [
+        {
+          "id": "U05-T01",
+          "number": "5.1",
+          "name": "Vector geoprocessing and overlay analysis"
+        },
+        {
+          "id": "U05-T02",
+          "number": "5.2",
+          "name": "Buffering and network analysis"
+        },
+        {
+          "id": "U05-T03",
+          "number": "5.3",
+          "name": "Raster local, focal and zonal operations"
+        },
+        {
+          "id": "U05-T04",
+          "number": "5.4",
+          "name": "Raster resampling, mosaic, clip and distance"
+        },
+        {
+          "id": "U05-T05",
+          "number": "5.5",
+          "name": "Spatial interpolation and geostatistics"
+        },
+        {
+          "id": "U05-T06",
+          "number": "5.6",
+          "name": "GIS modeling and ModelBuilder"
+        },
+        {
+          "id": "U05-T07",
+          "number": "5.7",
+          "name": "GIS programming, Python script tools and QGIS customization"
+        }
+      ]
+    },
+    {
+      "id": "U06",
+      "number": 6,
+      "name": "Spatial Data Infrastructure",
+      "hours": 3,
+      "topics": [
+        {
+          "id": "U06-T01",
+          "number": "6.1",
+          "name": "SDI concepts, components and trends"
+        },
+        {
+          "id": "U06-T02",
+          "number": "6.2",
+          "name": "Metadata and clearinghouses"
+        },
+        {
+          "id": "U06-T03",
+          "number": "6.3",
+          "name": "SDI interoperability, client-server architecture and technologies"
+        },
+        {
+          "id": "U06-T04",
+          "number": "6.4",
+          "name": "Legal aspects of SDI"
+        }
+      ]
+    },
+    {
+      "id": "U07",
+      "number": 7,
+      "name": "Open GIS",
+      "hours": 7,
+      "topics": [
+        {
+          "id": "U07-T01",
+          "number": "7.1",
+          "name": "Open concepts in GIS"
+        },
+        {
+          "id": "U07-T02",
+          "number": "7.2",
+          "name": "Open-source software for spatial analysis"
+        },
+        {
+          "id": "U07-T03",
+          "number": "7.3",
+          "name": "Web GIS systems"
+        },
+        {
+          "id": "U07-T04",
+          "number": "7.4",
+          "name": "Open-source GIS data"
+        },
+        {
+          "id": "U07-T05",
+          "number": "7.5",
+          "name": "GIS application case studies"
+        }
+      ]
+    }
+  ]
+}

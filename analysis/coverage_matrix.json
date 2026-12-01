@@ -1,0 +1,523 @@
+[
+  {
+    "topicId": "U01-T01",
+    "topic": "GIS overview, concepts and components",
+    "unitId": "U01",
+    "note": "unit_01_introduction.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 3,
+    "flashcardCount": 3,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U01-T02",
+    "topic": "Origin and history of GIS and geospatial technology",
+    "unitId": "U01",
+    "note": "unit_01_introduction.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 1,
+    "flashcardCount": 1,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U01-T03",
+    "topic": "Functions and benefits of GIS",
+    "unitId": "U01",
+    "note": "unit_01_introduction.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-04",
+      "PYQ-2080-04",
+      "PYQ-2081-01"
+    ],
+    "quizCount": 4,
+    "flashcardCount": 3,
+    "priority": "P1",
+    "complete": true
+  },
+  {
+    "topicId": "U01-T04",
+    "topic": "Scope and application areas of GIS",
+    "unitId": "U01",
+    "note": "unit_01_introduction.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 2,
+    "flashcardCount": 1,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U01-T05",
+    "topic": "DBMS, spatial data and attribute data",
+    "unitId": "U01",
+    "note": "unit_01_introduction.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2081-04"
+    ],
+    "quizCount": 5,
+    "flashcardCount": 4,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U02-T01",
+    "topic": "Geographic features, attributes and database mapping",
+    "unitId": "U02",
+    "note": "unit_02_mapping.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 0,
+    "flashcardCount": 0,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U02-T02",
+    "topic": "Thematic maps, map layers, scale, resolution and representation",
+    "unitId": "U02",
+    "note": "unit_02_mapping.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2080-14",
+      "PYQ-2081-13"
+    ],
+    "quizCount": 4,
+    "flashcardCount": 3,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U02-T03",
+    "topic": "Map outputs, elements, design and layout",
+    "unitId": "U02",
+    "note": "unit_02_mapping.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-14",
+      "PYQ-2081-12"
+    ],
+    "quizCount": 2,
+    "flashcardCount": 1,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U02-T04",
+    "topic": "Coordinate systems, projection systems and coordinate conversion",
+    "unitId": "U02",
+    "note": "unit_02_mapping.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-05",
+      "PYQ-2079-06",
+      "PYQ-2079-12",
+      "PYQ-2080-03",
+      "PYQ-2081-07"
+    ],
+    "quizCount": 9,
+    "flashcardCount": 8,
+    "priority": "P0",
+    "complete": true
+  },
+  {
+    "topicId": "U03-T01",
+    "topic": "Geographic phenomena, objects, fields and spatial modeling",
+    "unitId": "U03",
+    "note": "unit_03_data_models.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2080-01"
+    ],
+    "quizCount": 2,
+    "flashcardCount": 2,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U03-T02",
+    "topic": "Vector and raster data models",
+    "unitId": "U03",
+    "note": "unit_03_data_models.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-01",
+      "PYQ-2080-01",
+      "PYQ-2081-01"
+    ],
+    "quizCount": 4,
+    "flashcardCount": 3,
+    "priority": "P1",
+    "complete": true
+  },
+  {
+    "topicId": "U03-T03",
+    "topic": "Spatial relationships and topology",
+    "unitId": "U03",
+    "note": "unit_03_data_models.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-01",
+      "PYQ-2081-08"
+    ],
+    "quizCount": 4,
+    "flashcardCount": 4,
+    "priority": "P1",
+    "complete": true
+  },
+  {
+    "topicId": "U03-T04",
+    "topic": "GIS data formats and data conversion",
+    "unitId": "U03",
+    "note": "unit_03_data_models.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2080-04"
+    ],
+    "quizCount": 2,
+    "flashcardCount": 2,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U03-T05",
+    "topic": "Spatial database and geodatabase design",
+    "unitId": "U03",
+    "note": "unit_03_data_models.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2080-11"
+    ],
+    "quizCount": 3,
+    "flashcardCount": 1,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U04-T01",
+    "topic": "Spatial data capture methods",
+    "unitId": "U04",
+    "note": "unit_04_acquisition.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-10",
+      "PYQ-2080-05"
+    ],
+    "quizCount": 2,
+    "flashcardCount": 2,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U04-T02",
+    "topic": "Georeferencing and digitization",
+    "unitId": "U04",
+    "note": "unit_04_acquisition.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 2,
+    "flashcardCount": 2,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U04-T03",
+    "topic": "Data preparation, conversion and integration",
+    "unitId": "U04",
+    "note": "unit_04_acquisition.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 0,
+    "flashcardCount": 0,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U04-T04",
+    "topic": "Spatial data quality, accuracy and precision",
+    "unitId": "U04",
+    "note": "unit_04_acquisition.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2081-05"
+    ],
+    "quizCount": 2,
+    "flashcardCount": 2,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U04-T05",
+    "topic": "GNSS and GPS principles",
+    "unitId": "U04",
+    "note": "unit_04_acquisition.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-04",
+      "PYQ-2079-07",
+      "PYQ-2080-07",
+      "PYQ-2081-03"
+    ],
+    "quizCount": 5,
+    "flashcardCount": 5,
+    "priority": "P0",
+    "complete": true
+  },
+  {
+    "topicId": "U04-T06",
+    "topic": "Remote sensing principles and electromagnetic spectrum",
+    "unitId": "U04",
+    "note": "unit_04_acquisition.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-04",
+      "PYQ-2079-11",
+      "PYQ-2080-10",
+      "PYQ-2080-12",
+      "PYQ-2081-03",
+      "PYQ-2081-10"
+    ],
+    "quizCount": 4,
+    "flashcardCount": 1,
+    "priority": "P0",
+    "complete": true
+  },
+  {
+    "topicId": "U04-T07",
+    "topic": "Integration of remote sensing and GNSS with GIS",
+    "unitId": "U04",
+    "note": "unit_04_acquisition.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-04"
+    ],
+    "quizCount": 0,
+    "flashcardCount": 0,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U05-T01",
+    "topic": "Vector geoprocessing and overlay analysis",
+    "unitId": "U05",
+    "note": "unit_05_analysis.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-08",
+      "PYQ-2080-02",
+      "PYQ-2080-06",
+      "PYQ-2081-02"
+    ],
+    "quizCount": 4,
+    "flashcardCount": 4,
+    "priority": "P0",
+    "complete": true
+  },
+  {
+    "topicId": "U05-T02",
+    "topic": "Buffering and network analysis",
+    "unitId": "U05",
+    "note": "unit_05_analysis.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2080-02"
+    ],
+    "quizCount": 2,
+    "flashcardCount": 2,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U05-T03",
+    "topic": "Raster local, focal and zonal operations",
+    "unitId": "U05",
+    "note": "unit_05_analysis.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-02",
+      "PYQ-2079-09",
+      "PYQ-2080-08",
+      "PYQ-2081-06"
+    ],
+    "quizCount": 5,
+    "flashcardCount": 5,
+    "priority": "P0",
+    "complete": true
+  },
+  {
+    "topicId": "U05-T04",
+    "topic": "Raster resampling, mosaic, clip and distance",
+    "unitId": "U05",
+    "note": "unit_05_analysis.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 1,
+    "flashcardCount": 1,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U05-T05",
+    "topic": "Spatial interpolation and geostatistics",
+    "unitId": "U05",
+    "note": "unit_05_analysis.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2081-09"
+    ],
+    "quizCount": 3,
+    "flashcardCount": 0,
+    "priority": "P1",
+    "complete": true
+  },
+  {
+    "topicId": "U05-T06",
+    "topic": "GIS modeling and ModelBuilder",
+    "unitId": "U05",
+    "note": "unit_05_analysis.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 0,
+    "flashcardCount": 0,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U05-T07",
+    "topic": "GIS programming, Python script tools and QGIS customization",
+    "unitId": "U05",
+    "note": "unit_05_analysis.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 0,
+    "flashcardCount": 0,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U06-T01",
+    "topic": "SDI concepts, components and trends",
+    "unitId": "U06",
+    "note": "unit_06_sdi.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-13",
+      "PYQ-2080-09"
+    ],
+    "quizCount": 3,
+    "flashcardCount": 2,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U06-T02",
+    "topic": "Metadata and clearinghouses",
+    "unitId": "U06",
+    "note": "unit_06_sdi.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2080-09"
+    ],
+    "quizCount": 4,
+    "flashcardCount": 3,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U06-T03",
+    "topic": "SDI interoperability, client-server architecture and technologies",
+    "unitId": "U06",
+    "note": "unit_06_sdi.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 5,
+    "flashcardCount": 4,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U06-T04",
+    "topic": "Legal aspects of SDI",
+    "unitId": "U06",
+    "note": "unit_06_sdi.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 3,
+    "flashcardCount": 3,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U07-T01",
+    "topic": "Open concepts in GIS",
+    "unitId": "U07",
+    "note": "unit_07_open_gis.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-03"
+    ],
+    "quizCount": 2,
+    "flashcardCount": 1,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U07-T02",
+    "topic": "Open-source software for spatial analysis",
+    "unitId": "U07",
+    "note": "unit_07_open_gis.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-03"
+    ],
+    "quizCount": 4,
+    "flashcardCount": 3,
+    "priority": "P2",
+    "complete": true
+  },
+  {
+    "topicId": "U07-T03",
+    "topic": "Web GIS systems",
+    "unitId": "U07",
+    "note": "unit_07_open_gis.md",
+    "noteCovered": true,
+    "pyqIds": [
+      "PYQ-2079-03",
+      "PYQ-2080-13",
+      "PYQ-2081-11"
+    ],
+    "quizCount": 4,
+    "flashcardCount": 4,
+    "priority": "P1",
+    "complete": true
+  },
+  {
+    "topicId": "U07-T04",
+    "topic": "Open-source GIS data",
+    "unitId": "U07",
+    "note": "unit_07_open_gis.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 2,
+    "flashcardCount": 2,
+    "priority": "P3",
+    "complete": true
+  },
+  {
+    "topicId": "U07-T05",
+    "topic": "GIS application case studies",
+    "unitId": "U07",
+    "note": "unit_07_open_gis.md",
+    "noteCovered": true,
+    "pyqIds": [],
+    "quizCount": 3,
+    "flashcardCount": 2,
+    "priority": "P3",
+    "complete": true
+  }
+]

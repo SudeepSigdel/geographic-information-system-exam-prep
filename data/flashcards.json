@@ -1,0 +1,674 @@
+[
+  {
+    "id": "FC-001",
+    "unitId": "U01",
+    "topicId": "U01-T01",
+    "priority": "P3",
+    "front": "Which statement best defines GIS?",
+    "back": "An integrated system for managing, analyzing, and displaying geographically referenced data. GIS links spatial location, attributes, analysis, and visualization."
+  },
+  {
+    "id": "FC-002",
+    "unitId": "U01",
+    "topicId": "U01-T01",
+    "priority": "P3",
+    "front": "Which set contains the standard five GIS components?",
+    "back": "Hardware, software, data, people, and methods. The five components describe resources and organizational practice, not only technologies."
+  },
+  {
+    "id": "FC-003",
+    "unitId": "U01",
+    "topicId": "U01-T03",
+    "priority": "P1",
+    "front": "Which is a spatial query?",
+    "back": "Select schools within 500 m of a highway. “Within” uses a spatial relationship and distance."
+  },
+  {
+    "id": "FC-004",
+    "unitId": "U01",
+    "topicId": "U01-T03",
+    "priority": "P1",
+    "front": "What is the main role of GIS after remote sensing and GNSS data are collected?",
+    "back": "Integrate them with other layers for query, analysis, and communication. GIS turns observations into integrated, analyzable information but cannot remove every error."
+  },
+  {
+    "id": "FC-005",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "front": "A ward polygon and census table both contain ward_id. Which operation is most direct?",
+    "back": "Attribute join on ward_id. A common stable key supports an attribute join."
+  },
+  {
+    "id": "FC-006",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "front": "When should a spatial join be used?",
+    "back": "When records must be related by contains, intersects, or nearest. Spatial joins use geometry relationships rather than a pre-existing key."
+  },
+  {
+    "id": "FC-007",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "front": "What is a primary-key property?",
+    "back": "It uniquely identifies each row and is not null. A primary key must provide stable row identity."
+  },
+  {
+    "id": "FC-008",
+    "unitId": "U01",
+    "topicId": "U01-T04",
+    "priority": "P3",
+    "front": "Which sequence makes a GIS case study analytically complete?",
+    "back": "Inputs, analysis, output, decision, and limitation. A useful case links evidence and method to a decision and acknowledges limitations."
+  },
+  {
+    "id": "FC-009",
+    "unitId": "U01",
+    "topicId": "U01-T02",
+    "priority": "P3",
+    "front": "Why was database linkage a major GIS advance?",
+    "back": "It connected map geometry to searchable and updateable attributes. Database linkage made maps queryable and maintainable."
+  },
+  {
+    "id": "FC-010",
+    "unitId": "U01",
+    "topicId": "U01-T01",
+    "priority": "P3",
+    "front": "Which question is GIS best suited to answer?",
+    "back": "Which settlements are both flood-exposed and over 30 minutes from a shelter?. The question combines location, overlay, and network accessibility."
+  },
+  {
+    "id": "FC-011",
+    "unitId": "U01",
+    "topicId": "U01-T03",
+    "priority": "P1",
+    "front": "Which is an output or visualization function?",
+    "back": "Publishing a thematic web map from analysis results. A web map communicates analyzed geographic information."
+  },
+  {
+    "id": "FC-012",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "front": "A school point receives the ward name of the polygon containing it. This is:",
+    "back": "A point-in-polygon spatial join. Containment supplies the relationship."
+  },
+  {
+    "id": "FC-013",
+    "unitId": "U02",
+    "topicId": "U02-T02",
+    "priority": "P2",
+    "front": "On a 1:50,000 map, 1 cm represents:",
+    "back": "500 m. 50,000 cm equals 500 m."
+  },
+  {
+    "id": "FC-014",
+    "unitId": "U02",
+    "topicId": "U02-T02",
+    "priority": "P2",
+    "front": "Which statement about map scale is correct?",
+    "back": "1:5,000 is larger scale and more detailed than 1:500,000. Large-scale maps use a larger representative fraction and show more detail."
+  },
+  {
+    "id": "FC-015",
+    "unitId": "U02",
+    "topicId": "U02-T02",
+    "priority": "P2",
+    "front": "A 10 m raster cell describes primarily:",
+    "back": "Spatial resolution. Cell size indicates spatial sampling detail, not guaranteed accuracy."
+  },
+  {
+    "id": "FC-016",
+    "unitId": "U02",
+    "topicId": "U02-T03",
+    "priority": "P2",
+    "front": "Which map element explains symbol meaning?",
+    "back": "Legend. The legend decodes map symbols."
+  },
+  {
+    "id": "FC-017",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "front": "What is the geoid?",
+    "back": "An irregular equipotential gravity surface approximating mean sea level. The geoid is a physical gravity-related reference surface."
+  },
+  {
+    "id": "FC-018",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "front": "What does a geodetic datum do?",
+    "back": "Defines how an ellipsoid is positioned and oriented relative to Earth. A datum establishes the reference framework for coordinates."
+  },
+  {
+    "id": "FC-019",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "front": "Which projection property preserves local angles and shapes?",
+    "back": "Conformal. Conformal projections preserve local angles, though area is distorted."
+  },
+  {
+    "id": "FC-020",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "front": "Which projection is most suitable for comparing district areas?",
+    "back": "An appropriate equal-area projection. Equal-area projection preserves areal relationships."
+  },
+  {
+    "id": "FC-021",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "front": "How many longitudinal UTM zones are used globally?",
+    "back": "60. Each of 60 zones spans 6 degrees."
+  },
+  {
+    "id": "FC-022",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "front": "What is the width of a UTM zone?",
+    "back": "6 degrees of longitude. The 360-degree globe is divided into 60 six-degree zones."
+  },
+  {
+    "id": "FC-023",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "front": "Why is false easting used in UTM?",
+    "back": "To avoid negative easting coordinates within a zone. A 500,000 m false easting keeps common zone eastings positive."
+  },
+  {
+    "id": "FC-024",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "front": "What is wrong with merely assigning a new CRS label to misprojected coordinates?",
+    "back": "It changes metadata but not coordinate values. Reprojection computes new values; defining only labels existing values."
+  },
+  {
+    "id": "FC-025",
+    "unitId": "U03",
+    "topicId": "U03-T01",
+    "priority": "P2",
+    "front": "Which phenomenon is most naturally modeled as a field?",
+    "back": "Elevation. Elevation has a value conceptually at every location."
+  },
+  {
+    "id": "FC-026",
+    "unitId": "U03",
+    "topicId": "U03-T01",
+    "priority": "P2",
+    "front": "Why can a city be a point on one map and a polygon on another?",
+    "back": "Representation depends on purpose and scale. Cartographic abstraction changes with intended use and scale."
+  },
+  {
+    "id": "FC-027",
+    "unitId": "U03",
+    "topicId": "U03-T02",
+    "priority": "P1",
+    "front": "Which data model is generally most natural for satellite imagery?",
+    "back": "Raster. Imagery is sampled as a grid of pixel values."
+  },
+  {
+    "id": "FC-028",
+    "unitId": "U03",
+    "topicId": "U03-T02",
+    "priority": "P1",
+    "front": "Which is a vector strength?",
+    "back": "Precise representation of discrete boundaries. Coordinate geometry suits discrete boundaries."
+  },
+  {
+    "id": "FC-029",
+    "unitId": "U03",
+    "topicId": "U03-T02",
+    "priority": "P1",
+    "front": "What mainly controls raster spatial detail?",
+    "back": "Cell size. Finer cells sample space more densely."
+  },
+  {
+    "id": "FC-030",
+    "unitId": "U03",
+    "topicId": "U03-T03",
+    "priority": "P1",
+    "front": "Which topology relation allows road-route tracing?",
+    "back": "Connectivity. Edges must connect at nodes for network traversal."
+  },
+  {
+    "id": "FC-031",
+    "unitId": "U03",
+    "topicId": "U03-T03",
+    "priority": "P1",
+    "front": "Two wards sharing one boundary illustrate:",
+    "back": "Adjacency. Adjacency means polygons share an edge."
+  },
+  {
+    "id": "FC-032",
+    "unitId": "U03",
+    "topicId": "U03-T03",
+    "priority": "P1",
+    "front": "A well point lying inside a district polygon illustrates:",
+    "back": "Containment. Containment is the inside relationship."
+  },
+  {
+    "id": "FC-033",
+    "unitId": "U03",
+    "topicId": "U03-T03",
+    "priority": "P1",
+    "front": "What is a spaghetti-model weakness?",
+    "back": "Shared polygon boundaries may be duplicated inconsistently. Independent coordinate strings can disagree on shared boundaries."
+  },
+  {
+    "id": "FC-034",
+    "unitId": "U03",
+    "topicId": "U03-T04",
+    "priority": "P2",
+    "front": "Which format is a single SQLite-based container that can hold GIS tables?",
+    "back": "GeoPackage. GeoPackage supports multiple spatial tables in one database file."
+  },
+  {
+    "id": "FC-035",
+    "unitId": "U03",
+    "topicId": "U03-T04",
+    "priority": "P2",
+    "front": "After format conversion, what is the strongest validation?",
+    "back": "Check counts, geometry, attributes, CRS, extent, and nulls. Conversion can alter multiple structural and semantic properties."
+  },
+  {
+    "id": "FC-036",
+    "unitId": "U03",
+    "topicId": "U03-T05",
+    "priority": "P2",
+    "front": "Which comes first in geodatabase design?",
+    "back": "User requirements and intended queries. Purpose and requirements drive the schema."
+  },
+  {
+    "id": "FC-037",
+    "unitId": "U04",
+    "topicId": "U04-T01",
+    "priority": "P2",
+    "front": "Which is primary spatial data capture?",
+    "back": "A GNSS field survey. Primary capture observes the world directly."
+  },
+  {
+    "id": "FC-038",
+    "unitId": "U04",
+    "topicId": "U04-T01",
+    "priority": "P2",
+    "front": "Which factor is least defensible when choosing a capture method?",
+    "back": "Choosing only the method with the most attractive output. Method selection should follow fitness for purpose."
+  },
+  {
+    "id": "FC-039",
+    "unitId": "U04",
+    "topicId": "U04-T02",
+    "priority": "P3",
+    "front": "What is the best control-point pattern for georeferencing?",
+    "back": "Well-distributed, stable, clearly identifiable points. Good spatial distribution constrains the transformation."
+  },
+  {
+    "id": "FC-040",
+    "unitId": "U04",
+    "topicId": "U04-T02",
+    "priority": "P3",
+    "front": "Why is a low control-point RMSE insufficient by itself?",
+    "back": "Points can be clustered or wrong, and independent checks may still fail. Fit to control points is not independent positional validation."
+  },
+  {
+    "id": "FC-041",
+    "unitId": "U04",
+    "topicId": "U04-T04",
+    "priority": "P2",
+    "front": "A tight cluster far from a target center is:",
+    "back": "Precise but inaccurate. The measurements agree with each other but are biased."
+  },
+  {
+    "id": "FC-042",
+    "unitId": "U04",
+    "topicId": "U04-T04",
+    "priority": "P2",
+    "front": "Which is a GIS quality dimension?",
+    "back": "Logical consistency. Logical consistency assesses adherence to structural rules."
+  },
+  {
+    "id": "FC-043",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "front": "GPS is best described as:",
+    "back": "One satellite navigation system within GNSS. GNSS is the broader category."
+  },
+  {
+    "id": "FC-044",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "front": "Why are four GPS satellites normally needed?",
+    "back": "To solve three position coordinates plus receiver clock bias. The receiver clock is not perfectly synchronized."
+  },
+  {
+    "id": "FC-045",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "front": "GPS positioning uses primarily:",
+    "back": "Trilateration from measured ranges. Range-sphere intersection is trilateration."
+  },
+  {
+    "id": "FC-046",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "front": "What does high DOP indicate?",
+    "back": "Poor satellite geometry and weaker position precision. Dilution of precision increases when geometry is unfavorable."
+  },
+  {
+    "id": "FC-047",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "front": "How does DGPS improve a rover solution?",
+    "back": "A known reference estimates common errors and supplies corrections. Nearby reference and rover share several error components."
+  },
+  {
+    "id": "FC-048",
+    "unitId": "U04",
+    "topicId": "U04-T06",
+    "priority": "P0",
+    "front": "Which sensor is active?",
+    "back": "Radar. Radar transmits microwave energy and measures backscatter."
+  },
+  {
+    "id": "FC-049",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "front": "Which operation keeps input features inside a boundary and usually retains input attributes?",
+    "back": "Clip. Clip acts like a cookie cutter."
+  },
+  {
+    "id": "FC-050",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "front": "Which operation keeps common geometry and combines attributes from all inputs?",
+    "back": "Intersect. Intersect treats each input as analytical."
+  },
+  {
+    "id": "FC-051",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "front": "Which operation preserves all polygon areas from both inputs?",
+    "back": "Union. Union splits and retains all input polygon areas."
+  },
+  {
+    "id": "FC-052",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "front": "What are sliver polygons commonly caused by?",
+    "back": "Slightly mismatched overlay boundaries. Small boundary discrepancies create tiny intersection polygons."
+  },
+  {
+    "id": "FC-053",
+    "unitId": "U05",
+    "topicId": "U05-T02",
+    "priority": "P2",
+    "front": "Why should buffer distance use a suitable projected CRS or geodesic method?",
+    "back": "Angular degrees are not uniform ground metres. Distance must have meaningful ground units."
+  },
+  {
+    "id": "FC-054",
+    "unitId": "U05",
+    "topicId": "U05-T02",
+    "priority": "P2",
+    "front": "In network analysis, impedance can represent:",
+    "back": "Travel time, distance, or cost. Impedance is the quantity minimized or accumulated."
+  },
+  {
+    "id": "FC-055",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "front": "A local raster operation depends on:",
+    "back": "Corresponding cell values at the same location. Local operations calculate cell by cell."
+  },
+  {
+    "id": "FC-056",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "front": "A 3x3 mean filter is which operation?",
+    "back": "Focal. It uses a neighborhood around each output cell."
+  },
+  {
+    "id": "FC-057",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "front": "Mean elevation for each watershed is:",
+    "back": "Zonal analysis. Watersheds define zones used to summarize raster values."
+  },
+  {
+    "id": "FC-058",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "front": "Which neighborhood uses four orthogonal neighbors?",
+    "back": "Rook. Rook connectivity excludes diagonals."
+  },
+  {
+    "id": "FC-059",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "front": "Why standardize criteria before weighted overlay?",
+    "back": "Inputs may have different units and preference directions. Common scoring makes weighted combination meaningful."
+  },
+  {
+    "id": "FC-060",
+    "unitId": "U05",
+    "topicId": "U05-T04",
+    "priority": "P3",
+    "front": "Which resampling method should preserve categorical land-cover codes?",
+    "back": "Nearest neighbor. Nearest neighbor does not average class codes."
+  },
+  {
+    "id": "FC-061",
+    "unitId": "U06",
+    "topicId": "U06-T01",
+    "priority": "P2",
+    "front": "Which best defines SDI?",
+    "back": "A coordinated framework of data, standards, services, policy, institutions, and people. SDI is socio-technical infrastructure, not only a portal."
+  },
+  {
+    "id": "FC-062",
+    "unitId": "U06",
+    "topicId": "U06-T01",
+    "priority": "P2",
+    "front": "Which is critical for sustainable SDI?",
+    "back": "Clear stewardship and long-term governance. Sustainability requires responsibility and resources."
+  },
+  {
+    "id": "FC-063",
+    "unitId": "U06",
+    "topicId": "U06-T02",
+    "priority": "P3",
+    "front": "What is the primary purpose of metadata?",
+    "back": "Enable discovery, evaluation, access, and correct use. Metadata makes resources understandable and usable."
+  },
+  {
+    "id": "FC-064",
+    "unitId": "U06",
+    "topicId": "U06-T02",
+    "priority": "P3",
+    "front": "Which metadata element explains how data was created?",
+    "back": "Lineage. Lineage records sources and processing history."
+  },
+  {
+    "id": "FC-065",
+    "unitId": "U06",
+    "topicId": "U06-T02",
+    "priority": "P3",
+    "front": "What does an SDI clearinghouse usually store or index?",
+    "back": "Metadata that points to distributed resources. Catalogues support resource discovery across providers."
+  },
+  {
+    "id": "FC-066",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "front": "What is syntactic interoperability?",
+    "back": "Compatibility of encodings, formats, and interfaces. Syntax concerns exchange structure, not meaning or law."
+  },
+  {
+    "id": "FC-067",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "front": "Why are common file formats insufficient for full interoperability?",
+    "back": "Systems may still disagree on meaning, CRS, policy, and responsibility. Interoperability has semantic, spatial, organizational, and legal dimensions."
+  },
+  {
+    "id": "FC-068",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "front": "In client-server SDI, who typically executes database queries?",
+    "back": "The service/database tier. Servers mediate access to stored data and logic."
+  },
+  {
+    "id": "FC-069",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "front": "What is a cache tradeoff in Web GIS?",
+    "back": "Faster responses but possible stale content and extra storage. Cached tiles need refresh when sources change."
+  },
+  {
+    "id": "FC-070",
+    "unitId": "U06",
+    "topicId": "U06-T04",
+    "priority": "P3",
+    "front": "Which practice best protects sensitive location data?",
+    "back": "Minimize, aggregate, mask, and restrict access according to risk. Protection follows necessity and risk."
+  },
+  {
+    "id": "FC-071",
+    "unitId": "U06",
+    "topicId": "U06-T04",
+    "priority": "P3",
+    "front": "Open data means:",
+    "back": "Reuse is permitted under a stated license and conditions. Open licenses may still require attribution or share-alike."
+  },
+  {
+    "id": "FC-072",
+    "unitId": "U06",
+    "topicId": "U06-T04",
+    "priority": "P3",
+    "front": "Which is a legal or ethical SDI concern?",
+    "back": "Privacy and data sovereignty. Location data can affect people and jurisdictions."
+  },
+  {
+    "id": "FC-073",
+    "unitId": "U07",
+    "topicId": "U07-T01",
+    "priority": "P2",
+    "front": "Which distinction is correct?",
+    "back": "Open source concerns software rights; open data concerns data reuse rights. The concepts have different objects and licenses."
+  },
+  {
+    "id": "FC-074",
+    "unitId": "U07",
+    "topicId": "U07-T02",
+    "priority": "P2",
+    "front": "Which tool is primarily a spatial database extension?",
+    "back": "PostGIS. PostGIS adds spatial types, indexes, and functions to PostgreSQL."
+  },
+  {
+    "id": "FC-075",
+    "unitId": "U07",
+    "topicId": "U07-T02",
+    "priority": "P2",
+    "front": "Which tool is commonly used for raster/vector translation?",
+    "back": "GDAL/OGR. GDAL/OGR supports geospatial format conversion and processing."
+  },
+  {
+    "id": "FC-076",
+    "unitId": "U07",
+    "topicId": "U07-T02",
+    "priority": "P2",
+    "front": "Which tool is commonly used to publish geospatial web services?",
+    "back": "GeoServer. GeoServer exposes maps and features through web interfaces."
+  },
+  {
+    "id": "FC-077",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "front": "Which is the standard three-tier Web GIS sequence?",
+    "back": "Client, service/application, data. The tiers separate presentation, logic, and storage."
+  },
+  {
+    "id": "FC-078",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "front": "Why serve map tiles?",
+    "back": "To cache pre-rendered or prepared map pieces for fast display. Tiles improve delivery speed but need cache management."
+  },
+  {
+    "id": "FC-079",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "front": "Which is a Web GIS limitation?",
+    "back": "Network latency and security exposure. Networked delivery adds performance and security concerns."
+  },
+  {
+    "id": "FC-080",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "front": "When may vector features be preferable to map images?",
+    "back": "When rich feature interaction and client styling are required. Features enable interaction but may be heavier or sensitive."
+  },
+  {
+    "id": "FC-081",
+    "unitId": "U07",
+    "topicId": "U07-T04",
+    "priority": "P3",
+    "front": "A downloadable dataset with no license should be treated as:",
+    "back": "Not automatically authorized for reuse. Access does not establish reuse rights."
+  },
+  {
+    "id": "FC-082",
+    "unitId": "U07",
+    "topicId": "U07-T04",
+    "priority": "P3",
+    "front": "Which is essential before using open GIS data?",
+    "back": "Check license, date, completeness, CRS, lineage, and fitness. Open data still requires evaluation."
+  },
+  {
+    "id": "FC-083",
+    "unitId": "U07",
+    "topicId": "U07-T05",
+    "priority": "P3",
+    "front": "Which order creates a strong GIS case study answer?",
+    "back": "Objective, inputs, preparation, analysis, output, decision, limitation. The sequence shows how evidence supports action."
+  },
+  {
+    "id": "FC-084",
+    "unitId": "U07",
+    "topicId": "U07-T05",
+    "priority": "P3",
+    "front": "Why run sensitivity analysis in site selection?",
+    "back": "To see whether plausible weight changes alter rankings. Sensitivity reveals dependence on subjective weights."
+  }
+]

@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "QZ-001",
+    "unitId": "U01",
+    "topicId": "U01-T01",
+    "priority": "P3",
+    "difficulty": "easy",
+    "prompt": "Which statement best defines GIS?",
+    "options": [
+      "An integrated system for managing, analyzing, and displaying geographically referenced data",
+      "A device used only to obtain latitude and longitude",
+      "A drawing program for making attractive maps",
+      "A database that cannot store geometry"
+    ],
+    "correctIndex": 0,
+    "explanation": "GIS links spatial location, attributes, analysis, and visualization."
+  },
+  {
+    "id": "QZ-002",
+    "unitId": "U01",
+    "topicId": "U01-T01",
+    "priority": "P3",
+    "difficulty": "easy",
+    "prompt": "Which set contains the standard five GIS components?",
+    "options": [
+      "Maps, compasses, satellites, roads, and printers",
+      "Hardware, software, data, people, and methods",
+      "Input, output, latitude, longitude, and scale",
+      "Raster, vector, topology, GPS, and Internet"
+    ],
+    "correctIndex": 1,
+    "explanation": "The five components describe resources and organizational practice, not only technologies."
+  },
+  {
+    "id": "QZ-003",
+    "unitId": "U01",
+    "topicId": "U01-T03",
+    "priority": "P1",
+    "difficulty": "easy",
+    "prompt": "Which is a spatial query?",
+    "options": [
+      "Select schools whose name begins with S",
+      "Sort schools by enrollment",
+      "Select schools within 500 m of a highway",
+      "Count all rows in a table"
+    ],
+    "correctIndex": 2,
+    "explanation": "“Within” uses a spatial relationship and distance."
+  },
+  {
+    "id": "QZ-004",
+    "unitId": "U01",
+    "topicId": "U01-T03",
+    "priority": "P1",
+    "difficulty": "medium",
+    "prompt": "What is the main role of GIS after remote sensing and GNSS data are collected?",
+    "options": [
+      "Replace every field observation with an automatic result",
+      "Transmit satellite navigation signals",
+      "Correct all errors regardless of source quality",
+      "Integrate them with other layers for query, analysis, and communication"
+    ],
+    "correctIndex": 3,
+    "explanation": "GIS turns observations into integrated, analyzable information but cannot remove every error."
+  },
+  {
+    "id": "QZ-005",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "A ward polygon and census table both contain ward_id. Which operation is most direct?",
+    "options": [
+      "Attribute join on ward_id",
+      "Focal mean",
+      "Raster resampling",
+      "Geocoding"
+    ],
+    "correctIndex": 0,
+    "explanation": "A common stable key supports an attribute join."
+  },
+  {
+    "id": "QZ-006",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "When should a spatial join be used?",
+    "options": [
+      "When both tables already have the same unique key",
+      "When records must be related by contains, intersects, or nearest",
+      "When raster cells need smoothing",
+      "When a map needs a north arrow"
+    ],
+    "correctIndex": 1,
+    "explanation": "Spatial joins use geometry relationships rather than a pre-existing key."
+  },
+  {
+    "id": "QZ-007",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "What is a primary-key property?",
+    "options": [
+      "It stores every geometry as text",
+      "It always contains the feature name",
+      "It uniquely identifies each row and is not null",
+      "It is duplicated for every related record"
+    ],
+    "correctIndex": 2,
+    "explanation": "A primary key must provide stable row identity."
+  },
+  {
+    "id": "QZ-008",
+    "unitId": "U01",
+    "topicId": "U01-T04",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "Which sequence makes a GIS case study analytically complete?",
+    "options": [
+      "Software name, screenshot, and conclusion",
+      "Map title, color, and decoration",
+      "Coordinates, compass, and printer",
+      "Inputs, analysis, output, decision, and limitation"
+    ],
+    "correctIndex": 3,
+    "explanation": "A useful case links evidence and method to a decision and acknowledges limitations."
+  },
+  {
+    "id": "QZ-009",
+    "unitId": "U01",
+    "topicId": "U01-T02",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "Why was database linkage a major GIS advance?",
+    "options": [
+      "It connected map geometry to searchable and updateable attributes",
+      "It eliminated the need for coordinate systems",
+      "It made every dataset open source",
+      "It guaranteed positional accuracy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Database linkage made maps queryable and maintainable."
+  },
+  {
+    "id": "QZ-010",
+    "unitId": "U01",
+    "topicId": "U01-T01",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "Which question is GIS best suited to answer?",
+    "options": [
+      "What is the spelling of a district name?",
+      "Which settlements are both flood-exposed and over 30 minutes from a shelter?",
+      "What is the CPU clock speed?",
+      "Who typed a document first?"
+    ],
+    "correctIndex": 1,
+    "explanation": "The question combines location, overlay, and network accessibility."
+  },
+  {
+    "id": "QZ-011",
+    "unitId": "U01",
+    "topicId": "U01-T03",
+    "priority": "P1",
+    "difficulty": "easy",
+    "prompt": "Which is an output or visualization function?",
+    "options": [
+      "Measuring a GNSS pseudorange",
+      "Defining a database primary key only",
+      "Publishing a thematic web map from analysis results",
+      "Repairing a satellite clock"
+    ],
+    "correctIndex": 2,
+    "explanation": "A web map communicates analyzed geographic information."
+  },
+  {
+    "id": "QZ-012",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "A school point receives the ward name of the polygon containing it. This is:",
+    "options": [
+      "A one-to-one attribute join on school name",
+      "A focal raster operation",
+      "A datum transformation",
+      "A point-in-polygon spatial join"
+    ],
+    "correctIndex": 3,
+    "explanation": "Containment supplies the relationship."
+  },
+  {
+    "id": "QZ-013",
+    "unitId": "U01",
+    "topicId": "U01-T04",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "Which is the strongest disaster-risk GIS use?",
+    "options": [
+      "Overlay hazard, exposure, and access layers to prioritize action",
+      "Choose the brightest map colors",
+      "Store hazards without dates",
+      "Assume every mapped feature is equally accurate"
+    ],
+    "correctIndex": 0,
+    "explanation": "Risk decisions require integrated evidence and documented quality."
+  },
+  {
+    "id": "QZ-014",
+    "unitId": "U01",
+    "topicId": "U01-T03",
+    "priority": "P1",
+    "difficulty": "easy",
+    "prompt": "Which limitation should accompany a GIS benefit claim?",
+    "options": [
+      "GIS cannot use attribute data",
+      "Results depend on source quality, assumptions, and model design",
+      "GIS works only without networks",
+      "GIS has no role in visualization"
+    ],
+    "correctIndex": 1,
+    "explanation": "GIS supports decisions, but poor data and assumptions can produce poor results."
+  },
+  {
+    "id": "QZ-015",
+    "unitId": "U01",
+    "topicId": "U01-T05",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "Why is joining tables by inconsistent place names risky?",
+    "options": [
+      "Names are always numeric",
+      "Spatial indexes cannot store names",
+      "Spelling and naming differences can create missed or incorrect matches",
+      "A name automatically changes CRS"
+    ],
+    "correctIndex": 2,
+    "explanation": "Stable identifiers are safer than uncontrolled text names."
+  },
+  {
+    "id": "QZ-016",
+    "unitId": "U02",
+    "topicId": "U02-T02",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "On a 1:50,000 map, 1 cm represents:",
+    "options": [
+      "50 m",
+      "5 km",
+      "50 km",
+      "500 m"
+    ],
+    "correctIndex": 3,
+    "explanation": "50,000 cm equals 500 m."
+  },
+  {
+    "id": "QZ-017",
+    "unitId": "U02",
+    "topicId": "U02-T02",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which statement about map scale is correct?",
+    "options": [
+      "1:5,000 is larger scale and more detailed than 1:500,000",
+      "A larger denominator always means more detail",
+      "Scale and resolution are identical",
+      "Small-scale maps cover smaller areas"
+    ],
+    "correctIndex": 0,
+    "explanation": "Large-scale maps use a larger representative fraction and show more detail."
+  },
+  {
+    "id": "QZ-018",
+    "unitId": "U02",
+    "topicId": "U02-T02",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "A 10 m raster cell describes primarily:",
+    "options": [
+      "Guaranteed positional accuracy",
+      "Spatial resolution",
+      "Radiometric resolution",
+      "Map projection property"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cell size indicates spatial sampling detail, not guaranteed accuracy."
+  },
+  {
+    "id": "QZ-019",
+    "unitId": "U02",
+    "topicId": "U02-T03",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which map element explains symbol meaning?",
+    "options": [
+      "Northing",
+      "Datum",
+      "Legend",
+      "Neatline"
+    ],
+    "correctIndex": 2,
+    "explanation": "The legend decodes map symbols."
+  },
+  {
+    "id": "QZ-020",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "difficulty": "medium",
+    "prompt": "What is the geoid?",
+    "options": [
+      "A perfect sphere used by every GPS receiver",
+      "A flat projected coordinate grid",
+      "A database of elevation points",
+      "An irregular equipotential gravity surface approximating mean sea level"
+    ],
+    "correctIndex": 3,
+    "explanation": "The geoid is a physical gravity-related reference surface."
+  },
+  {
+    "id": "QZ-021",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "difficulty": "medium",
+    "prompt": "What does a geodetic datum do?",
+    "options": [
+      "Defines how an ellipsoid is positioned and oriented relative to Earth",
+      "Removes all projection distortion",
+      "Chooses map colors and labels",
+      "Converts raster data to vector"
+    ],
+    "correctIndex": 0,
+    "explanation": "A datum establishes the reference framework for coordinates."
+  },
+  {
+    "id": "QZ-022",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "Which projection property preserves local angles and shapes?",
+    "options": [
+      "Equal-area",
+      "Conformal",
+      "Equidistant everywhere",
+      "Perspective"
+    ],
+    "correctIndex": 1,
+    "explanation": "Conformal projections preserve local angles, though area is distorted."
+  },
+  {
+    "id": "QZ-023",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "difficulty": "medium",
+    "prompt": "Which projection is most suitable for comparing district areas?",
+    "options": [
+      "Web Mercator without qualification",
+      "Any geographic latitude-longitude display",
+      "An appropriate equal-area projection",
+      "A conformal projection chosen only for shape"
+    ],
+    "correctIndex": 2,
+    "explanation": "Equal-area projection preserves areal relationships."
+  },
+  {
+    "id": "QZ-024",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "How many longitudinal UTM zones are used globally?",
+    "options": [
+      "24",
+      "90",
+      "360",
+      "60"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each of 60 zones spans 6 degrees."
+  },
+  {
+    "id": "QZ-025",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "What is the width of a UTM zone?",
+    "options": [
+      "6 degrees of longitude",
+      "3 degrees of latitude",
+      "10 degrees of longitude",
+      "15 degrees of longitude"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 360-degree globe is divided into 60 six-degree zones."
+  },
+  {
+    "id": "QZ-026",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "difficulty": "medium",
+    "prompt": "Why is false easting used in UTM?",
+    "options": [
+      "To preserve area everywhere",
+      "To avoid negative easting coordinates within a zone",
+      "To convert latitude into height",
+      "To remove atmospheric delay"
+    ],
+    "correctIndex": 1,
+    "explanation": "A 500,000 m false easting keeps common zone eastings positive."
+  },
+  {
+    "id": "QZ-027",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "difficulty": "hard",
+    "prompt": "What is wrong with merely assigning a new CRS label to misprojected coordinates?",
+    "options": [
+      "It always performs an exact datum transformation",
+      "It resamples imagery correctly",
+      "It changes metadata but not coordinate values",
+      "It guarantees metre units"
+    ],
+    "correctIndex": 2,
+    "explanation": "Reprojection computes new values; defining only labels existing values."
+  },
+  {
+    "id": "QZ-028",
+    "unitId": "U02",
+    "topicId": "U02-T03",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "Which layout choice best establishes visual hierarchy?",
+    "options": [
+      "Make the north arrow the largest object",
+      "Use equal visual weight for every item",
+      "Fill every empty space with text",
+      "Make the mapped subject prominent and supporting elements subordinate"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hierarchy directs attention to the map purpose."
+  },
+  {
+    "id": "QZ-029",
+    "unitId": "U02",
+    "topicId": "U02-T02",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "A choropleth of disease burden should usually map:",
+    "options": [
+      "A rate normalized by relevant population",
+      "Raw counts regardless of population",
+      "Random colors without class labels",
+      "Feature IDs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Normalization allows fair comparison among unequal populations."
+  },
+  {
+    "id": "QZ-030",
+    "unitId": "U02",
+    "topicId": "U02-T04",
+    "priority": "P0",
+    "difficulty": "hard",
+    "prompt": "Nepal spans more than one UTM zone. What follows for a national analysis?",
+    "options": [
+      "UTM cannot be used anywhere in Nepal",
+      "Choose a deliberate common CRS instead of merging zone coordinates blindly",
+      "All zone coordinates are automatically seamless",
+      "Longitude should be treated as metres"
+    ],
+    "correctIndex": 1,
+    "explanation": "Multi-zone extent requires an analysis-aware CRS decision."
+  },
+  {
+    "id": "QZ-031",
+    "unitId": "U03",
+    "topicId": "U03-T01",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which phenomenon is most naturally modeled as a field?",
+    "options": [
+      "A cadastral parcel",
+      "A named bridge",
+      "Elevation",
+      "A bus stop identifier"
+    ],
+    "correctIndex": 2,
+    "explanation": "Elevation has a value conceptually at every location."
+  },
+  {
+    "id": "QZ-032",
+    "unitId": "U03",
+    "topicId": "U03-T01",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "Why can a city be a point on one map and a polygon on another?",
+    "options": [
+      "The city changes physical form when zooming",
+      "Vector models cannot store cities",
+      "Points always have higher accuracy",
+      "Representation depends on purpose and scale"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cartographic abstraction changes with intended use and scale."
+  },
+  {
+    "id": "QZ-033",
+    "unitId": "U03",
+    "topicId": "U03-T02",
+    "priority": "P1",
+    "difficulty": "easy",
+    "prompt": "Which data model is generally most natural for satellite imagery?",
+    "options": [
+      "Raster",
+      "Topological arc-node only",
+      "Tabular without geometry",
+      "A single polygon"
+    ],
+    "correctIndex": 0,
+    "explanation": "Imagery is sampled as a grid of pixel values."
+  },
+  {
+    "id": "QZ-034",
+    "unitId": "U03",
+    "topicId": "U03-T02",
+    "priority": "P1",
+    "difficulty": "easy",
+    "prompt": "Which is a vector strength?",
+    "options": [
+      "Implicit cell-by-cell neighborhood",
+      "Precise representation of discrete boundaries",
+      "No need for a coordinate system",
+      "Unlimited accuracy at every scale"
+    ],
+    "correctIndex": 1,
+    "explanation": "Coordinate geometry suits discrete boundaries."
+  },
+  {
+    "id": "QZ-035",
+    "unitId": "U03",
+    "topicId": "U03-T02",
+    "priority": "P1",
+    "difficulty": "easy",
+    "prompt": "What mainly controls raster spatial detail?",
+    "options": [
+      "Field-name length",
+      "Number of database users",
+      "Cell size",
+      "Legend position"
+    ],
+    "correctIndex": 2,
+    "explanation": "Finer cells sample space more densely."
+  },
+  {
+    "id": "QZ-036",
+    "unitId": "U03",
+    "topicId": "U03-T03",
+    "priority": "P1",
+    "difficulty": "easy",
+    "prompt": "Which topology relation allows road-route tracing?",
+    "options": [
+      "Radiometry",
+      "Scale hierarchy",
+      "Color adjacency only",
+      "Connectivity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Edges must connect at nodes for network traversal."
+  },
+  {
+    "id": "QZ-037",
+    "unitId": "U03",
+    "topicId": "U03-T03",
+    "priority": "P1",
+    "difficulty": "easy",
+    "prompt": "Two wards sharing one boundary illustrate:",
+    "options": [
+      "Adjacency",
+      "Containment",
+      "Interpolation",
+      "Resampling"
+    ],
+    "correctIndex": 0,
+    "explanation": "Adjacency means polygons share an edge."
+  },
+  {
+    "id": "QZ-038",
+    "unitId": "U03",
+    "topicId": "U03-T03",
+    "priority": "P1",
+    "difficulty": "easy",
+    "prompt": "A well point lying inside a district polygon illustrates:",
+    "options": [
+      "Connectivity",
+      "Containment",
+      "Conformality",
+      "Precision"
+    ],
+    "correctIndex": 1,
+    "explanation": "Containment is the inside relationship."
+  },
+  {
+    "id": "QZ-039",
+    "unitId": "U03",
+    "topicId": "U03-T03",
+    "priority": "P1",
+    "difficulty": "medium",
+    "prompt": "What is a spaghetti-model weakness?",
+    "options": [
+      "It cannot draw any geometry",
+      "It always requires a raster grid",
+      "Shared polygon boundaries may be duplicated inconsistently",
+      "It preserves topology too strictly"
+    ],
+    "correctIndex": 2,
+    "explanation": "Independent coordinate strings can disagree on shared boundaries."
+  },
+  {
+    "id": "QZ-040",
+    "unitId": "U03",
+    "topicId": "U03-T04",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "Which format is a single SQLite-based container that can hold GIS tables?",
+    "options": [
+      "Shapefile component set",
+      "Plain PNG",
+      "CSV without coordinates",
+      "GeoPackage"
+    ],
+    "correctIndex": 3,
+    "explanation": "GeoPackage supports multiple spatial tables in one database file."
+  },
+  {
+    "id": "QZ-041",
+    "unitId": "U03",
+    "topicId": "U03-T04",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "After format conversion, what is the strongest validation?",
+    "options": [
+      "Check counts, geometry, attributes, CRS, extent, and nulls",
+      "Check only whether the file opens",
+      "Rename the extension manually",
+      "Assume standards prevent data loss"
+    ],
+    "correctIndex": 0,
+    "explanation": "Conversion can alter multiple structural and semantic properties."
+  },
+  {
+    "id": "QZ-042",
+    "unitId": "U03",
+    "topicId": "U03-T05",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which comes first in geodatabase design?",
+    "options": [
+      "Choosing random field names",
+      "User requirements and intended queries",
+      "Building a web map",
+      "Deleting source metadata"
+    ],
+    "correctIndex": 1,
+    "explanation": "Purpose and requirements drive the schema."
+  },
+  {
+    "id": "QZ-043",
+    "unitId": "U03",
+    "topicId": "U03-T05",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "How is a many-to-many relationship usually represented?",
+    "options": [
+      "By duplicating all geometries",
+      "With a map legend",
+      "With a linking table containing foreign keys",
+      "By converting every table to raster"
+    ],
+    "correctIndex": 2,
+    "explanation": "A junction table stores each association."
+  },
+  {
+    "id": "QZ-044",
+    "unitId": "U03",
+    "topicId": "U03-T05",
+    "priority": "P2",
+    "difficulty": "hard",
+    "prompt": "What does a spatial index primarily do?",
+    "options": [
+      "Improves survey accuracy",
+      "Changes the datum",
+      "Adds missing attributes automatically",
+      "Narrows candidate geometries before exact spatial tests"
+    ],
+    "correctIndex": 3,
+    "explanation": "Indexes accelerate location-based retrieval."
+  },
+  {
+    "id": "QZ-045",
+    "unitId": "U03",
+    "topicId": "U03-T02",
+    "priority": "P1",
+    "difficulty": "medium",
+    "prompt": "What can happen during raster-to-vector conversion?",
+    "options": [
+      "Boundaries are traced but source resolution limits retained accuracy",
+      "Real detail beyond the raster is created",
+      "The coordinate system becomes unnecessary",
+      "All topology is automatically perfect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vectorization cannot recover information absent from pixels."
+  },
+  {
+    "id": "QZ-046",
+    "unitId": "U04",
+    "topicId": "U04-T01",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which is primary spatial data capture?",
+    "options": [
+      "Downloading an existing shapefile",
+      "A GNSS field survey",
+      "Scanning a printed map",
+      "Converting GeoJSON to GeoPackage"
+    ],
+    "correctIndex": 1,
+    "explanation": "Primary capture observes the world directly."
+  },
+  {
+    "id": "QZ-047",
+    "unitId": "U04",
+    "topicId": "U04-T01",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which factor is least defensible when choosing a capture method?",
+    "options": [
+      "Required accuracy",
+      "Area and access",
+      "Choosing only the method with the most attractive output",
+      "Cost and time"
+    ],
+    "correctIndex": 2,
+    "explanation": "Method selection should follow fitness for purpose."
+  },
+  {
+    "id": "QZ-048",
+    "unitId": "U04",
+    "topicId": "U04-T02",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "What is the best control-point pattern for georeferencing?",
+    "options": [
+      "All points clustered in one corner",
+      "Moving vehicles along one road",
+      "Points chosen only for low residual after repeated deletion",
+      "Well-distributed, stable, clearly identifiable points"
+    ],
+    "correctIndex": 3,
+    "explanation": "Good spatial distribution constrains the transformation."
+  },
+  {
+    "id": "QZ-049",
+    "unitId": "U04",
+    "topicId": "U04-T02",
+    "priority": "P3",
+    "difficulty": "hard",
+    "prompt": "Why is a low control-point RMSE insufficient by itself?",
+    "options": [
+      "Points can be clustered or wrong, and independent checks may still fail",
+      "RMSE never uses distances",
+      "A low RMSE proves the source is current",
+      "RMSE automatically checks attributes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fit to control points is not independent positional validation."
+  },
+  {
+    "id": "QZ-050",
+    "unitId": "U04",
+    "topicId": "U04-T04",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "A tight cluster far from a target center is:",
+    "options": [
+      "Accurate and precise",
+      "Precise but inaccurate",
+      "Accurate but imprecise",
+      "Neither measurable nor repeatable"
+    ],
+    "correctIndex": 1,
+    "explanation": "The measurements agree with each other but are biased."
+  },
+  {
+    "id": "QZ-051",
+    "unitId": "U04",
+    "topicId": "U04-T04",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which is a GIS quality dimension?",
+    "options": [
+      "Button color",
+      "CPU brand",
+      "Logical consistency",
+      "File-name length"
+    ],
+    "correctIndex": 2,
+    "explanation": "Logical consistency assesses adherence to structural rules."
+  },
+  {
+    "id": "QZ-052",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "GPS is best described as:",
+    "options": [
+      "A remote-sensing image classification",
+      "A map projection",
+      "A raster overlay operator",
+      "One satellite navigation system within GNSS"
+    ],
+    "correctIndex": 3,
+    "explanation": "GNSS is the broader category."
+  },
+  {
+    "id": "QZ-053",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "difficulty": "medium",
+    "prompt": "Why are four GPS satellites normally needed?",
+    "options": [
+      "To solve three position coordinates plus receiver clock bias",
+      "To calculate only map scale",
+      "To remove every atmospheric error",
+      "To create four raster bands"
+    ],
+    "correctIndex": 0,
+    "explanation": "The receiver clock is not perfectly synchronized."
+  },
+  {
+    "id": "QZ-054",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "GPS positioning uses primarily:",
+    "options": [
+      "Triangulation from interior angles only",
+      "Trilateration from measured ranges",
+      "Focal averaging",
+      "Polygon overlay"
+    ],
+    "correctIndex": 1,
+    "explanation": "Range-sphere intersection is trilateration."
+  },
+  {
+    "id": "QZ-055",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "difficulty": "hard",
+    "prompt": "What does high DOP indicate?",
+    "options": [
+      "Perfect atmospheric correction",
+      "High raster resolution",
+      "Poor satellite geometry and weaker position precision",
+      "A valid map legend"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dilution of precision increases when geometry is unfavorable."
+  },
+  {
+    "id": "QZ-056",
+    "unitId": "U04",
+    "topicId": "U04-T05",
+    "priority": "P0",
+    "difficulty": "medium",
+    "prompt": "How does DGPS improve a rover solution?",
+    "options": [
+      "It adds decorative map labels",
+      "It replaces satellites with cell towers in all cases",
+      "It removes local rover multipath completely",
+      "A known reference estimates common errors and supplies corrections"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nearby reference and rover share several error components."
+  },
+  {
+    "id": "QZ-057",
+    "unitId": "U04",
+    "topicId": "U04-T06",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "Which sensor is active?",
+    "options": [
+      "Radar",
+      "A passive multispectral camera using sunlight",
+      "A thermal radiometer detecting emitted heat",
+      "A printed aerial photograph"
+    ],
+    "correctIndex": 0,
+    "explanation": "Radar transmits microwave energy and measures backscatter."
+  },
+  {
+    "id": "QZ-058",
+    "unitId": "U04",
+    "topicId": "U04-T06",
+    "priority": "P0",
+    "difficulty": "medium",
+    "prompt": "Which statement about passive sensing is correct?",
+    "options": [
+      "It never works at night under any wavelength",
+      "It detects naturally reflected or emitted energy",
+      "It emits a pulse toward every target",
+      "It is unaffected by cloud and shadow"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thermal passive sensors can detect emitted energy, including at night."
+  },
+  {
+    "id": "QZ-059",
+    "unitId": "U04",
+    "topicId": "U04-T06",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "What does spectral resolution describe?",
+    "options": [
+      "Pixel ground size",
+      "Revisit interval",
+      "The number and width of wavelength bands",
+      "Number of stored brightness levels only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spectral resolution concerns wavelength discrimination."
+  },
+  {
+    "id": "QZ-060",
+    "unitId": "U04",
+    "topicId": "U04-T06",
+    "priority": "P0",
+    "difficulty": "medium",
+    "prompt": "If NIR=0.62 and Red=0.18, NDVI is:",
+    "options": [
+      "0.80",
+      "0.44",
+      "3.44",
+      "0.55"
+    ],
+    "correctIndex": 3,
+    "explanation": "(0.62-0.18)/(0.62+0.18)=0.44/0.80=0.55."
+  },
+  {
+    "id": "QZ-061",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "Which operation keeps input features inside a boundary and usually retains input attributes?",
+    "options": [
+      "Clip",
+      "Union",
+      "Dissolve",
+      "Focal mean"
+    ],
+    "correctIndex": 0,
+    "explanation": "Clip acts like a cookie cutter."
+  },
+  {
+    "id": "QZ-062",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "Which operation keeps common geometry and combines attributes from all inputs?",
+    "options": [
+      "Clip",
+      "Intersect",
+      "Erase",
+      "Mosaic"
+    ],
+    "correctIndex": 1,
+    "explanation": "Intersect treats each input as analytical."
+  },
+  {
+    "id": "QZ-063",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "difficulty": "medium",
+    "prompt": "Which operation preserves all polygon areas from both inputs?",
+    "options": [
+      "Clip",
+      "Nearest-neighbor resampling",
+      "Union",
+      "Buffer only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Union splits and retains all input polygon areas."
+  },
+  {
+    "id": "QZ-064",
+    "unitId": "U05",
+    "topicId": "U05-T01",
+    "priority": "P0",
+    "difficulty": "medium",
+    "prompt": "What are sliver polygons commonly caused by?",
+    "options": [
+      "Perfectly aligned cells",
+      "A database primary key",
+      "A north arrow",
+      "Slightly mismatched overlay boundaries"
+    ],
+    "correctIndex": 3,
+    "explanation": "Small boundary discrepancies create tiny intersection polygons."
+  },
+  {
+    "id": "QZ-065",
+    "unitId": "U05",
+    "topicId": "U05-T02",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "Why should buffer distance use a suitable projected CRS or geodesic method?",
+    "options": [
+      "Angular degrees are not uniform ground metres",
+      "Buffers require raster data only",
+      "A projected CRS removes all measurement error",
+      "Topology cannot store circles"
+    ],
+    "correctIndex": 0,
+    "explanation": "Distance must have meaningful ground units."
+  },
+  {
+    "id": "QZ-066",
+    "unitId": "U05",
+    "topicId": "U05-T02",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "In network analysis, impedance can represent:",
+    "options": [
+      "Only line color",
+      "Travel time, distance, or cost",
+      "Raster cell identifier",
+      "Projection name"
+    ],
+    "correctIndex": 1,
+    "explanation": "Impedance is the quantity minimized or accumulated."
+  },
+  {
+    "id": "QZ-067",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "A local raster operation depends on:",
+    "options": [
+      "Every cell in the entire raster only",
+      "A moving window around the cell",
+      "Corresponding cell values at the same location",
+      "Administrative zone membership only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Local operations calculate cell by cell."
+  },
+  {
+    "id": "QZ-068",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "A 3x3 mean filter is which operation?",
+    "options": [
+      "Local",
+      "Zonal",
+      "Attribute join",
+      "Focal"
+    ],
+    "correctIndex": 3,
+    "explanation": "It uses a neighborhood around each output cell."
+  },
+  {
+    "id": "QZ-069",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "Mean elevation for each watershed is:",
+    "options": [
+      "Zonal analysis",
+      "Local comparison",
+      "Vector dissolve only",
+      "Geocoding"
+    ],
+    "correctIndex": 0,
+    "explanation": "Watersheds define zones used to summarize raster values."
+  },
+  {
+    "id": "QZ-070",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "difficulty": "easy",
+    "prompt": "Which neighborhood uses four orthogonal neighbors?",
+    "options": [
+      "Queen",
+      "Rook",
+      "Annular",
+      "Wedge only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rook connectivity excludes diagonals."
+  },
+  {
+    "id": "QZ-071",
+    "unitId": "U05",
+    "topicId": "U05-T03",
+    "priority": "P0",
+    "difficulty": "medium",
+    "prompt": "Why standardize criteria before weighted overlay?",
+    "options": [
+      "It guarantees correct weights",
+      "It eliminates all uncertainty",
+      "Inputs may have different units and preference directions",
+      "It converts every result to vector"
+    ],
+    "correctIndex": 2,
+    "explanation": "Common scoring makes weighted combination meaningful."
+  },
+  {
+    "id": "QZ-072",
+    "unitId": "U05",
+    "topicId": "U05-T04",
+    "priority": "P3",
+    "difficulty": "easy",
+    "prompt": "Which resampling method should preserve categorical land-cover codes?",
+    "options": [
+      "Bilinear interpolation",
+      "Cubic convolution",
+      "Polynomial trend",
+      "Nearest neighbor"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nearest neighbor does not average class codes."
+  },
+  {
+    "id": "QZ-073",
+    "unitId": "U05",
+    "topicId": "U05-T05",
+    "priority": "P1",
+    "difficulty": "medium",
+    "prompt": "In IDW, increasing the power generally:",
+    "options": [
+      "Gives nearby samples more influence",
+      "Makes every sample equally weighted",
+      "Turns values into categories",
+      "Removes sample clustering automatically"
+    ],
+    "correctIndex": 0,
+    "explanation": "Weights decay faster with distance at higher power."
+  },
+  {
+    "id": "QZ-074",
+    "unitId": "U05",
+    "topicId": "U05-T05",
+    "priority": "P1",
+    "difficulty": "hard",
+    "prompt": "What does a variogram range represent?",
+    "options": [
+      "The maximum attribute value",
+      "The distance beyond which modeled spatial correlation becomes weak/negligible",
+      "Raster cell width",
+      "Map scale denominator"
+    ],
+    "correctIndex": 1,
+    "explanation": "The range is the correlation distance in the fitted model."
+  },
+  {
+    "id": "QZ-075",
+    "unitId": "U05",
+    "topicId": "U05-T05",
+    "priority": "P1",
+    "difficulty": "medium",
+    "prompt": "Why cross-validate an interpolation?",
+    "options": [
+      "To guarantee the smoothest surface",
+      "To convert vector samples into topology",
+      "To estimate prediction error at omitted sample locations",
+      "To choose colors for the output"
+    ],
+    "correctIndex": 2,
+    "explanation": "Withholding observations tests predictive performance."
+  },
+  {
+    "id": "QZ-076",
+    "unitId": "U06",
+    "topicId": "U06-T01",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which best defines SDI?",
+    "options": [
+      "A single online map viewer",
+      "One folder of shapefiles",
+      "A GPS constellation",
+      "A coordinated framework of data, standards, services, policy, institutions, and people"
+    ],
+    "correctIndex": 3,
+    "explanation": "SDI is socio-technical infrastructure, not only a portal."
+  },
+  {
+    "id": "QZ-077",
+    "unitId": "U06",
+    "topicId": "U06-T01",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "Which is critical for sustainable SDI?",
+    "options": [
+      "Clear stewardship and long-term governance",
+      "A temporary website without ownership",
+      "No metadata to reduce work",
+      "A proprietary format known only to one person"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sustainability requires responsibility and resources."
+  },
+  {
+    "id": "QZ-078",
+    "unitId": "U06",
+    "topicId": "U06-T02",
+    "priority": "P3",
+    "difficulty": "easy",
+    "prompt": "What is the primary purpose of metadata?",
+    "options": [
+      "Increase satellite signal strength",
+      "Enable discovery, evaluation, access, and correct use",
+      "Remove all licensing conditions",
+      "Replace the dataset itself"
+    ],
+    "correctIndex": 1,
+    "explanation": "Metadata makes resources understandable and usable."
+  },
+  {
+    "id": "QZ-079",
+    "unitId": "U06",
+    "topicId": "U06-T02",
+    "priority": "P3",
+    "difficulty": "easy",
+    "prompt": "Which metadata element explains how data was created?",
+    "options": [
+      "North arrow",
+      "Pixel color",
+      "Lineage",
+      "User password"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lineage records sources and processing history."
+  },
+  {
+    "id": "QZ-080",
+    "unitId": "U06",
+    "topicId": "U06-T02",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "What does an SDI clearinghouse usually store or index?",
+    "options": [
+      "Only printed atlases",
+      "Receiver clock corrections",
+      "A single local raster with no description",
+      "Metadata that points to distributed resources"
+    ],
+    "correctIndex": 3,
+    "explanation": "Catalogues support resource discovery across providers."
+  },
+  {
+    "id": "QZ-081",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "What is syntactic interoperability?",
+    "options": [
+      "Compatibility of encodings, formats, and interfaces",
+      "Agreement on policy ownership only",
+      "Identical interpretation of every term",
+      "Legal permission to redistribute"
+    ],
+    "correctIndex": 0,
+    "explanation": "Syntax concerns exchange structure, not meaning or law."
+  },
+  {
+    "id": "QZ-082",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "difficulty": "hard",
+    "prompt": "Why are common file formats insufficient for full interoperability?",
+    "options": [
+      "Formats always remove metadata",
+      "Systems may still disagree on meaning, CRS, policy, and responsibility",
+      "Files cannot contain geometry",
+      "Servers never read standards"
+    ],
+    "correctIndex": 1,
+    "explanation": "Interoperability has semantic, spatial, organizational, and legal dimensions."
+  },
+  {
+    "id": "QZ-083",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "difficulty": "easy",
+    "prompt": "In client-server SDI, who typically executes database queries?",
+    "options": [
+      "The printed legend",
+      "The map scale bar",
+      "The service/database tier",
+      "The GNSS satellite alone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Servers mediate access to stored data and logic."
+  },
+  {
+    "id": "QZ-084",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "What is a cache tradeoff in Web GIS?",
+    "options": [
+      "Higher accuracy with no cost",
+      "Automatic legal permission",
+      "Removal of coordinate systems",
+      "Faster responses but possible stale content and extra storage"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cached tiles need refresh when sources change."
+  },
+  {
+    "id": "QZ-085",
+    "unitId": "U06",
+    "topicId": "U06-T04",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "Which practice best protects sensitive location data?",
+    "options": [
+      "Minimize, aggregate, mask, and restrict access according to risk",
+      "Publish exact household coordinates by default",
+      "Remove the license statement",
+      "Claim metadata is private but expose the data"
+    ],
+    "correctIndex": 0,
+    "explanation": "Protection follows necessity and risk."
+  },
+  {
+    "id": "QZ-086",
+    "unitId": "U06",
+    "topicId": "U06-T04",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "Open data means:",
+    "options": [
+      "No attribution can ever be required",
+      "Reuse is permitted under a stated license and conditions",
+      "Every dataset is in the public domain",
+      "Quality is guaranteed by openness"
+    ],
+    "correctIndex": 1,
+    "explanation": "Open licenses may still require attribution or share-alike."
+  },
+  {
+    "id": "QZ-087",
+    "unitId": "U06",
+    "topicId": "U06-T04",
+    "priority": "P3",
+    "difficulty": "easy",
+    "prompt": "Which is a legal or ethical SDI concern?",
+    "options": [
+      "Focal window size only",
+      "North-arrow style",
+      "Privacy and data sovereignty",
+      "Screen brightness"
+    ],
+    "correctIndex": 2,
+    "explanation": "Location data can affect people and jurisdictions."
+  },
+  {
+    "id": "QZ-088",
+    "unitId": "U06",
+    "topicId": "U06-T01",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which item is not enough by itself to constitute SDI?",
+    "options": [
+      "Standards",
+      "Institutional coordination",
+      "Metadata",
+      "A geoportal"
+    ],
+    "correctIndex": 3,
+    "explanation": "A portal is one access component, not the full infrastructure."
+  },
+  {
+    "id": "QZ-089",
+    "unitId": "U06",
+    "topicId": "U06-T02",
+    "priority": "P3",
+    "difficulty": "easy",
+    "prompt": "Which metadata field is essential for assessing freshness?",
+    "options": [
+      "Publication/update date and frequency",
+      "Legend font",
+      "Browser width",
+      "CPU speed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Temporal metadata shows currency."
+  },
+  {
+    "id": "QZ-090",
+    "unitId": "U06",
+    "topicId": "U06-T03",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "Semantic interoperability requires:",
+    "options": [
+      "Only identical file extensions",
+      "Shared meaning and vocabularies",
+      "A faster network cable",
+      "The same screen resolution"
+    ],
+    "correctIndex": 1,
+    "explanation": "Systems must interpret exchanged concepts consistently."
+  },
+  {
+    "id": "QZ-091",
+    "unitId": "U07",
+    "topicId": "U07-T01",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which distinction is correct?",
+    "options": [
+      "Open source and open data are identical",
+      "Free-of-cost always means open",
+      "Open source concerns software rights; open data concerns data reuse rights",
+      "Open standards prohibit multiple implementations"
+    ],
+    "correctIndex": 2,
+    "explanation": "The concepts have different objects and licenses."
+  },
+  {
+    "id": "QZ-092",
+    "unitId": "U07",
+    "topicId": "U07-T02",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which tool is primarily a spatial database extension?",
+    "options": [
+      "Leaflet",
+      "QGIS print layout",
+      "A north arrow",
+      "PostGIS"
+    ],
+    "correctIndex": 3,
+    "explanation": "PostGIS adds spatial types, indexes, and functions to PostgreSQL."
+  },
+  {
+    "id": "QZ-093",
+    "unitId": "U07",
+    "topicId": "U07-T02",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which tool is commonly used for raster/vector translation?",
+    "options": [
+      "GDAL/OGR",
+      "A web browser bookmark",
+      "GPS control segment",
+      "A map legend"
+    ],
+    "correctIndex": 0,
+    "explanation": "GDAL/OGR supports geospatial format conversion and processing."
+  },
+  {
+    "id": "QZ-094",
+    "unitId": "U07",
+    "topicId": "U07-T02",
+    "priority": "P2",
+    "difficulty": "easy",
+    "prompt": "Which tool is commonly used to publish geospatial web services?",
+    "options": [
+      "A passive radiometer",
+      "GeoServer",
+      "A shapefile field name",
+      "A scale denominator"
+    ],
+    "correctIndex": 1,
+    "explanation": "GeoServer exposes maps and features through web interfaces."
+  },
+  {
+    "id": "QZ-095",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "difficulty": "easy",
+    "prompt": "Which is the standard three-tier Web GIS sequence?",
+    "options": [
+      "Datum, ellipsoid, geoid",
+      "Point, line, polygon",
+      "Client, service/application, data",
+      "Input, printer, paper"
+    ],
+    "correctIndex": 2,
+    "explanation": "The tiers separate presentation, logic, and storage."
+  },
+  {
+    "id": "QZ-096",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "difficulty": "medium",
+    "prompt": "Why serve map tiles?",
+    "options": [
+      "To preserve raw vector editing in every case",
+      "To eliminate server storage",
+      "To guarantee current data without invalidation",
+      "To cache pre-rendered or prepared map pieces for fast display"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tiles improve delivery speed but need cache management."
+  },
+  {
+    "id": "QZ-097",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "difficulty": "easy",
+    "prompt": "Which is a Web GIS limitation?",
+    "options": [
+      "Network latency and security exposure",
+      "No ability to share maps",
+      "No centralized update possibility",
+      "No browser can display coordinates"
+    ],
+    "correctIndex": 0,
+    "explanation": "Networked delivery adds performance and security concerns."
+  },
+  {
+    "id": "QZ-098",
+    "unitId": "U07",
+    "topicId": "U07-T03",
+    "priority": "P1",
+    "difficulty": "medium",
+    "prompt": "When may vector features be preferable to map images?",
+    "options": [
+      "When no attributes may leave the server",
+      "When rich feature interaction and client styling are required",
+      "When the client must receive no geometry",
+      "When bandwidth is always zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Features enable interaction but may be heavier or sensitive."
+  },
+  {
+    "id": "QZ-099",
+    "unitId": "U07",
+    "topicId": "U07-T04",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "A downloadable dataset with no license should be treated as:",
+    "options": [
+      "Automatically public domain",
+      "Guaranteed open data",
+      "Not automatically authorized for reuse",
+      "Free from privacy obligations"
+    ],
+    "correctIndex": 2,
+    "explanation": "Access does not establish reuse rights."
+  },
+  {
+    "id": "QZ-100",
+    "unitId": "U07",
+    "topicId": "U07-T04",
+    "priority": "P3",
+    "difficulty": "easy",
+    "prompt": "Which is essential before using open GIS data?",
+    "options": [
+      "Assume crowdsourced data is complete everywhere",
+      "Remove provider attribution",
+      "Convert it before inspecting metadata",
+      "Check license, date, completeness, CRS, lineage, and fitness"
+    ],
+    "correctIndex": 3,
+    "explanation": "Open data still requires evaluation."
+  },
+  {
+    "id": "QZ-101",
+    "unitId": "U07",
+    "topicId": "U07-T05",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "Which order creates a strong GIS case study answer?",
+    "options": [
+      "Objective, inputs, preparation, analysis, output, decision, limitation",
+      "Software logo, color, and slogan",
+      "Conclusion before data and method",
+      "Only an output screenshot"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sequence shows how evidence supports action."
+  },
+  {
+    "id": "QZ-102",
+    "unitId": "U07",
+    "topicId": "U07-T05",
+    "priority": "P3",
+    "difficulty": "hard",
+    "prompt": "Why run sensitivity analysis in site selection?",
+    "options": [
+      "To force the preferred site to win",
+      "To see whether plausible weight changes alter rankings",
+      "To remove all uncertainty",
+      "To convert polygons into points"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sensitivity reveals dependence on subjective weights."
+  },
+  {
+    "id": "QZ-103",
+    "unitId": "U07",
+    "topicId": "U07-T01",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "What is a key open-standard benefit?",
+    "options": [
+      "One vendor controls every implementation",
+      "Source data becomes accurate automatically",
+      "Independent systems can implement a shared interface",
+      "Licenses become unnecessary"
+    ],
+    "correctIndex": 2,
+    "explanation": "Open specifications support interoperability and reduce lock-in."
+  },
+  {
+    "id": "QZ-104",
+    "unitId": "U07",
+    "topicId": "U07-T02",
+    "priority": "P2",
+    "difficulty": "medium",
+    "prompt": "Why can open-source GIS still have substantial cost?",
+    "options": [
+      "The license always charges per map",
+      "Open software cannot run on existing hardware",
+      "Source code prevents customization",
+      "Training, integration, support, maintenance, and infrastructure remain necessary"
+    ],
+    "correctIndex": 3,
+    "explanation": "Total cost includes people and operations."
+  },
+  {
+    "id": "QZ-105",
+    "unitId": "U07",
+    "topicId": "U07-T05",
+    "priority": "P3",
+    "difficulty": "medium",
+    "prompt": "Why should flood response avoid publishing precise vulnerable-household locations publicly?",
+    "options": [
+      "Privacy and safety risk may outweigh public-detail benefit",
+      "Precise locations cannot be represented in GIS",
+      "Web maps have no access controls",
+      "Flood data never includes people"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ethical publication applies proportional access and data minimization."
+  }
+]
