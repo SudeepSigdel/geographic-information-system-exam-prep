@@ -28,10 +28,13 @@ Original source files are never modified. Paper scans are excluded by `.gitignor
 
 The workflow in `.github/workflows/deploy.yml` validates, builds, and deploys `docs/` on pushes to `main` or manual dispatch. Relative asset URLs and hash navigation work under a repository subpath.
 
-After creating an empty GitHub repository:
+- Repository: https://github.com/SudeepSigdel/geographic-information-system-exam-prep
+- Live site: https://sudeepsigdel.github.io/geographic-information-system-exam-prep/
+
+To connect a fresh local clone manually:
 
 ```powershell
-git remote add origin https://github.com/YOUR-USER/YOUR-REPOSITORY.git
+git remote add origin https://github.com/SudeepSigdel/geographic-information-system-exam-prep.git
 git push -u origin main
 ```
 

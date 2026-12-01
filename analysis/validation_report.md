@@ -38,6 +38,8 @@ Node test runner: 3 passed, 0 failed.
 - Passed: local HTTP server returned status 200 for `/`, `/assets/data.js`, and `/assets/app.js`.
 - Passed: relative asset paths and hash routes do not depend on the domain root, supporting GitHub repository subpaths.
 - Passed: original PNG papers are not copied to `docs/` and are excluded from Git commits by `.gitignore`.
+- Passed: GitHub Actions build and deploy jobs completed successfully (run 46681415417).
+- Passed: the live index, data asset, and application script each returned HTTP 200 from `https://sudeepsigdel.github.io/geographic-information-system-exam-prep/`.
 
 ## Interactive features implemented
 

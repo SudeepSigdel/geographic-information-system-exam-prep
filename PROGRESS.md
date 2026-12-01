@@ -50,6 +50,7 @@ Last updated: 2026-12-01 (Asia/Kathmandu)
 - [x] Offline exports.
 - [x] GitHub Pages workflow.
 - [x] Git initialization, clean first commit, and deployment readiness audit.
+- [x] Public GitHub repository created, Pages enabled, workflow passed, and live URL returned HTTP 200.
 
 ## Known issues and assumptions
 
@@ -75,4 +76,4 @@ See `README.md` for the project layout. Key outputs are `docs/`, `data/`, `conte
 
 ## Next recommended action
 
-Connect an authorized GitHub remote and push `main`. The Pages workflow will validate and deploy automatically. No remote was configured in the starting workspace.
+Use the live site for study. For future edits, run `npm.cmd run check`, commit, and push `main`; the Pages workflow redeploys automatically.
